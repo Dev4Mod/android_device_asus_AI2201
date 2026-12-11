@@ -1385,7 +1385,6 @@ vendor/lib/libcdsprpc.so
 vendor/lib/libcert_parse.wpa_s.so
 vendor/lib/libchiarcutils.so
 vendor/lib/libchilog.so
-vendor/lib/libcld80211.so
 vendor/lib/libcne.so
 vendor/lib/libcneapiclient.so
 vendor/lib/libcnelog.so
@@ -1602,7 +1601,6 @@ vendor/lib/libril-qc-radioconfig.so
 vendor/lib/libril.so
 vendor/lib/librilqmimiscservices.so
 vendor/lib/librilutils.so
-vendor/lib/librmnetctl.so
 vendor/lib/librpmb.so
 vendor/lib/libscveCommon.so
 vendor/lib/libscveCommon_stub.so
@@ -1813,7 +1811,6 @@ vendor/lib/vendor.qti.esepowermanager@1.1.so
 vendor/lib/vendor.qti.gnss-V1-ndk_platform.so
 vendor/lib/vendor.qti.gnss-service.so
 vendor/lib/vendor.qti.hardware.AGMIPC@1.0-impl.so
-vendor/lib/vendor.qti.hardware.AGMIPC@1.0.so
 vendor/lib/vendor.qti.hardware.ListenSoundModel@1.0-impl.so
 vendor/lib/vendor.qti.hardware.ListenSoundModel@1.0.so
 vendor/lib/vendor.qti.hardware.alarm@1.0.so
@@ -1848,7 +1845,6 @@ vendor/lib/vendor.qti.hardware.iop@1.0.so
 vendor/lib/vendor.qti.hardware.iop@2.0.so
 vendor/lib/vendor.qti.hardware.mwqemadapter@1.0.so
 vendor/lib/vendor.qti.hardware.pal@1.0-impl.so
-vendor/lib/vendor.qti.hardware.pal@1.0.so
 vendor/lib/vendor.qti.hardware.power.powermodule@1.0.so
 vendor/lib/vendor.qti.hardware.qccsyshal@1.0.so
 vendor/lib/vendor.qti.hardware.qccsyshal@1.1.so
@@ -2260,7 +2256,6 @@ vendor/lib64/libcdsprpc.so
 vendor/lib64/libcert_parse.wpa_s.so
 vendor/lib64/libchiarcutils.so
 vendor/lib64/libchilog.so
-vendor/lib64/libcld80211.so
 vendor/lib64/libcne.so
 vendor/lib64/libcneapiclient.so
 vendor/lib64/libcnelog.so
@@ -2533,7 +2528,6 @@ vendor/lib64/libril-qc-radioconfig.so
 vendor/lib64/libril.so
 vendor/lib64/librilqmimiscservices.so
 vendor/lib64/librilutils.so
-vendor/lib64/librmnetctl.so
 vendor/lib64/librpmb.so
 vendor/lib64/libscveCommon.so
 vendor/lib64/libscveCommon_stub.so
@@ -2685,7 +2679,6 @@ vendor/lib64/vendor.qti.esepowermanager@1.1.so
 vendor/lib64/vendor.qti.gnss-V1-ndk_platform.so
 vendor/lib64/vendor.qti.gnss-service.so
 vendor/lib64/vendor.qti.hardware.AGMIPC@1.0-impl.so
-vendor/lib64/vendor.qti.hardware.AGMIPC@1.0.so
 vendor/lib64/vendor.qti.hardware.ListenSoundModel@1.0-impl.so
 vendor/lib64/vendor.qti.hardware.ListenSoundModel@1.0.so
 vendor/lib64/vendor.qti.hardware.alarm@1.0.so
@@ -2730,7 +2723,6 @@ vendor/lib64/vendor.qti.hardware.limits@1.0.so
 vendor/lib64/vendor.qti.hardware.limits@1.1.so
 vendor/lib64/vendor.qti.hardware.mwqemadapter@1.0.so
 vendor/lib64/vendor.qti.hardware.pal@1.0-impl.so
-vendor/lib64/vendor.qti.hardware.pal@1.0.so
 vendor/lib64/vendor.qti.hardware.power.powermodule@1.0.so
 vendor/lib64/vendor.qti.hardware.qccsyshal@1.0.so
 vendor/lib64/vendor.qti.hardware.qccsyshal@1.1.so
@@ -2841,7 +2833,6 @@ vendor/bin/hw/vendor.ims.zenmotion@1.0-service
 vendor/bin/hw/vendor.pixelworks.hardware.display.iris-service
 vendor/bin/hw/vendor.pixelworks.hardware.feature.irisfeature-service
 vendor/bin/hw/vendor.qti.hardware.auralight@1.0-service
-vendor/bin/hw/vendor.qti.hardware.display.demura-service
 vendor/bin/hw/vibratorcontrol_client
 vendor/etc/acdbdata/AI2201/AI2201_acdb_cal.acdb
 vendor/etc/acdbdata/AI2201/AI2201_workspaceFileXml.qwsp
@@ -2890,7 +2881,6 @@ vendor/etc/init/vendor.ims.zenmotion@1.0-service.rc
 vendor/etc/init/vendor.pixelworks.hardware.display.iris-service.rc
 vendor/etc/init/vendor.pixelworks.hardware.feature.irisfeature-service.rc
 vendor/etc/init/vendor.qti.hardware.auralight@1.0-service.rc
-vendor/etc/init/vendor.qti.hardware.display.demura-service.rc
 vendor/etc/inparm/irissoft/inparm_ai2201_mp/ModifyHistory.txt
 vendor/etc/inparm/irissoft/inparm_ai2201_mp/inParm.lst
 vendor/etc/inparm/irissoft/inparm_ai2201_mp/inParm1.txt
@@ -2958,7 +2948,6 @@ vendor/etc/sensors/config/diwali_vertigo_lsm6dst_0.json
 vendor/etc/sensors/config/diwali_vertigo_lsm6dst_1.json
 vendor/etc/vintf/manifest/vendor.pixelworks.hardware.display.iris-service.xml
 vendor/etc/vintf/manifest/vendor.pixelworks.hardware.feature.irisfeature-service.xml
-vendor/etc/vintf/manifest/vendor.qti.hardware.display.demura-service.xml
 vendor/firmware/ASUS_ROG_FAN6.bin
 vendor/firmware/ASUS_ROG_FAN6_2LED.bin
 vendor/firmware/ASUS_ROG_FAN6_3LED.bin
@@ -3391,7 +3380,6 @@ vendor/lib64/hw/vendor.qti.hardware.auralight@1.0-impl.so
 vendor/lib64/ese_client.so
 vendor/lib64/ese_spi_nxp.so
 vendor/lib64/hal_libnfc.so
-vendor/lib64/libfilefinder.so
 vendor/lib64/libpwirisIoctlWrapper.so
 vendor/lib64/libpwirisPCS.so
 vendor/lib64/libpwiriscalibrate.so
