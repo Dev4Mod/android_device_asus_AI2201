@@ -26,10 +26,12 @@ disablePreFlashOnForTouchAE=TRUE
 preFlashMaxFrameWaitLimitAF=40
 FDFilterEngine=4
 numPCRsBeforeStreamOn=0
+
 #debugDataSizeAEC=510000
+#debugDataSizeAF=200000
+#debugDataSizeAWB=700000
+
 FPSForHALOutputBufferCombined=480
 pdafHWEnable=0
-#debugDataSizeAWB=700000
-#debugDataSizeAF=200000
-enableDMEbasedMCTF=TRUE
 halBufferMgrMode=0
+enableDMEbasedMCTF=TRUE

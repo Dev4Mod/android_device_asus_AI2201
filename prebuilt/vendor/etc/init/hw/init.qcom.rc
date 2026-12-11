@@ -197,11 +197,20 @@ on boot
     chown system system /sys/class/sensors/apds9930-proximity/enable
     chown system system /sys/class/sensors/apds9930-proximity/poll_delay
 
+    # set wifi link file.
+    setprop wlan.driver.status unloaded
+    setprop vendor.wlan.softap.driver.status unloaded
+    setprop vendor.bluetooth.status off
+    setprop persist.vendor.asus.wlandriver.ver 3
+
     # Create directory used for display
     # for backward compatibility
     mkdir /persist/display 0770 system graphics
     mkdir /mnt/vendor/persist/display 0770 system graphics
 
+    # ASUS_BSP +++ ClayWang "For checking support front RGB or not"
+    setprop ro.asus.screen.colortemp.enable 0
+    # ASUS_BSP --- 
     #ASUS_BSP +++ ClayWang "Proximity/Light sensor"
     chown system shell /sys/class/sensors/psensor/switch
     chown system shell /sys/class/sensors/psensor/inf_cal
@@ -883,10 +892,22 @@ on property:ro.vendor.config.versatility=*
 on property:persist.logd.config.versatility=*
     restart vendor.sar_setting
 
+on property:vendor.sla.enabled=*
+    setprop log.sla.enabled ${vendor.sla.enabled}
+
+on property:log.sla.enabled=*
+    restart vendor.sar_setting
+
 on property:vendor.wlan.softap.driver.status=*
     setprop log.wlan.softap.driver.status ${vendor.wlan.softap.driver.status}
 
 on property:log.wlan.softap.driver.status=*
+    restart vendor.sar_setting
+
+on property:sys.asus.aura.gamepad=*
+    setprop log.asus.aura.gamepad ${sys.asus.aura.gamepad}
+
+on property:log.asus.aura.gamepad=*
     restart vendor.sar_setting
 
 on property:log.asus.reducesar=*
