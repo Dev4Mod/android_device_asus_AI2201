@@ -3141,10 +3141,7 @@ vendor/firmware/slpi_8450
 vendor/firmware/snt8155_v0.bin
 vendor/firmware/snt8155_v1.bin
 vendor/firmware/snt8155_v2.bin
-vendor/firmware/wlan/qca_cld/qca6490/COUNTRY
 vendor/firmware/wlan/qca_cld/qca6490/WCNSS_qcom_cfg.ini
-vendor/firmware/wlan/qca_cld/qca6490/wlan_mac.bin
-vendor/firmware/wlanmdsp.otaupdate
 vendor/firmware_dallas/CAMERA_ICP.b00
 vendor/firmware_dallas/CAMERA_ICP.b01
 vendor/firmware_dallas/CAMERA_ICP.b02

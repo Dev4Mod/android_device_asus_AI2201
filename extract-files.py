@@ -42,9 +42,7 @@ lib_fixups: lib_fixups_user_type = {
 
 blob_fixups: blob_fixups_user_type = {
     'system/priv-app/AsusCamera/AsusCamera.apk': blob_fixup()
-        .apktool_patch('blob-patches/AsusCamera.patch', '-s'),
-    'system/priv-app/AsusGallery/AsusGallery.apk': blob_fixup()
-        .apktool_patch('blob-patches/AsusGallery.patch', '-s'),
+        .apktool_patch('blob-patches/AsusCamera.patch'),
     'system_ext/priv-app/com.qualcomm.location/com.qualcomm.location.apk': blob_fixup()
         .apktool_patch('blob-patches/com.qualcomm.location.patch'),
     ('vendor/bin/vendor.dpmd',
@@ -106,7 +104,7 @@ blob_fixups: blob_fixups_user_type = {
 }  # fmt: skip
 
 module = ExtractUtilsModule(
-    'zenfone9',
+    'AI2201',
     'asus',
     blob_fixups=blob_fixups,
     lib_fixups=lib_fixups,
