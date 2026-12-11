@@ -20,7 +20,6 @@
 # product configuration (apps).
 #
 $(call inherit-product, vendor/asus/AI2201/AI2201-vendor.mk)
-$(call inherit-product-if-exists, vendor/images/asus/zf9/zf9-app.mk)
 
 # fusefs / disable sdcardfs usage
 $(call inherit-product, $(SRC_TARGET_DIR)/product/emulated_storage.mk)
@@ -46,7 +45,6 @@ DEVICE_PACKAGE_OVERLAYS += \
 PRODUCT_PACKAGES += \
     FrameworksResOverlay \
     FrameworksResVendorOverlay \
-    OmniRomResInternalOverlay \
     SettingsOverlay \
     SettingsProviderOverlay \
     SystemUIOverlay \
@@ -61,7 +59,7 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/virtual_ab_ota/launch_with_ven
 
 AB_OTA_POSTINSTALL_CONFIG += \
     RUN_POSTINSTALL_system=true \
-    POSTINSTALL_PATH_system=system/bin/omnipreopt_script \
+    POSTINSTALL_PATH_system=system/bin/otapreopt_script \
     FILESYSTEM_TYPE_system=ext4 \
     POSTINSTALL_OPTIONAL_system=true
 
@@ -72,8 +70,7 @@ AB_OTA_POSTINSTALL_CONFIG += \
     POSTINSTALL_OPTIONAL_vendor=true
 
 PRODUCT_PACKAGES += \
-    checkpoint_gc \
-    omnipreopt_script
+    checkpoint_gc
 
 # Adreno
 PRODUCT_COPY_FILES += \

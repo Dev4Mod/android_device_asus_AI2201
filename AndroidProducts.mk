@@ -1,6 +1,6 @@
 PRODUCT_MAKEFILES := \
-    $(LOCAL_DIR)/aicp_zenfone9.mk
+    $(LOCAL_DIR)/lineage_AI2201.mk
 
 COMMON_LUNCH_CHOICES := \
-    aicp_zenfone9-userdebug \
-    aicp_zenfone9-eng
+    lineage_AI2201-ap4a-userdebug \
+    lineage_AI2201-ap4a-user
