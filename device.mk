@@ -76,10 +76,6 @@ PRODUCT_PACKAGES += \
 PRODUCT_COPY_FILES += \
     frameworks/native/data/etc/android.hardware.vulkan.version-1_1.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.vulkan.version-1_1.xml
 
-# ANT+
-PRODUCT_PACKAGES += \
-    AntHalService
-
 # Api
 BOARD_SHIPPING_API_LEVEL := 31
 PRODUCT_SHIPPING_API_LEVEL := $(BOARD_SHIPPING_API_LEVEL)
@@ -140,7 +136,11 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.memtrack-service
 
 -include hardware/qcom-caf/sm8450/display/config/display-board.mk
--include hardware/qcom-caf/sm8450/display/config/display-product.mk
+PRODUCT_PACKAGES += \
+    android.hardware.graphics.mapper@4.0-impl-qti-display \
+    vendor.qti.hardware.display.allocator-service \
+    vendor.qti.hardware.display.composer-service \
+    vendor.qti.hardware.display.demura-service
 
 # DRM
 PRODUCT_PACKAGES += \
@@ -175,16 +175,7 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/keylayout/goodixfp.kl:system/usr/keylayout/goodixfp.kl \
     $(LOCAL_PATH)/keylayout/i-rocks_Bluetooth_Keyboard.kl:system/usr/keylayout/i-rocks_Bluetooth_Keyboard.kl
 
-# Lights
-PRODUCT_PACKAGES += \
-    vendor.qti.hardware.lights.service
-
-# Live Wallpapers
-PRODUCT_PACKAGES += \
-    LiveWallpapers \
-    LiveWallpapersPicker \
-    VisualizationWallpapers \
-    librs_jni
+# Lights: serviço de fábrica do ROG 6, vem dos blobs
 
 # Mount Point symlink
 PRODUCT_PACKAGES += \
@@ -276,8 +267,7 @@ PRODUCT_PACKAGES += \
     qti-telephony-utils \
     qti_telephony_utils.xml \
     qti-telephony-utils-prd \
-    qti_telephony_utils_prd.xml \
-    tcmiface
+    qti_telephony_utils_prd.xml
 
 # Update engine
 PRODUCT_PACKAGES += \
