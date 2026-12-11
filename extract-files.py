@@ -37,9 +37,6 @@ lib_fixups: lib_fixups_user_type = {
         'com.qualcomm.qti.dpm.api@1.0',
         'vendor.qti.diaghal@1.0',
         'vendor.qti.imsrtpservice@3.0',
-        'vendor.qti.hardware.camera.aon@1.0',
-        'vendor.qti.hardware.camera.device@1.0',
-        'vendor.qti.hardware.camera.postproc@1.0',
         'lib_bt_aptx',
         'lib_bt_ble',
         'lib_bt_bundle',
@@ -66,7 +63,6 @@ lib_fixups: lib_fixups_user_type = {
         'libvolumelistener',
         'vendor.qti.hardware.AGMIPC@1.0-impl',
         'vendor.qti.hardware.pal@1.0-impl',
-        'com.dsi.ant@1.0',
     ): lib_fixup_vendor_suffix,
     (
     ): lib_fixup_remove,
