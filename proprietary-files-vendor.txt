@@ -3402,8 +3402,6 @@ vendor/lib64/vendor.ims.twinviewdock@1.0.so
 vendor/lib64/vendor.ims.wifiantennamode@1.0.so
 vendor/lib64/vendor.ims.zenmotion@1.0.so
 vendor/lib64/vendor.nxp.eventprocessor@1.0.so
-vendor/lib64/vendor.nxp.nxpese@1.0.so
-vendor/lib64/vendor.nxp.nxpnfc@2.0.so
 vendor/lib64/vendor.nxp.nxpnfclegacy@1.0.so
 vendor/lib64/vendor.pixelworks.hardware.display@1.0.so
 vendor/lib64/vendor.pixelworks.hardware.display@1.1.so
