@@ -3410,3 +3410,12 @@ vendor/lib64/vendor.qti.hardware.auralight@1.0.so
 vendor/lib64/vendor.qti.hardware.camera.aon@1.0.so;MODULE_SUFFIX=_vendor
 vendor/lib64/vendor.qti.hardware.camera.device@1.0.so;MODULE_SUFFIX=_vendor
 vendor/lib64/vendor.qti.hardware.camera.postproc@1.0.so;MODULE_SUFFIX=_vendor
+
+# AI2201 - vibração de fábrica (AAC RichTap + chip Awinic)
+vendor/bin/hw/vendor.qti.hardware.vibrator.service
+vendor/etc/init/vendor.qti.hardware.vibrator.service.rc
+vendor/etc/vintf/manifest/vendor.qti.hardware.vibrator.service.xml
+vendor/lib64/libaacvibrator.so
+vendor/lib64/libqtivibratoreffect.so
+vendor/lib64/vendor.aac.hardware.richtap.vibrator-V1-ndk_platform.so
+vendor/lib64/vendor.qti.hardware.vibrator.impl.so

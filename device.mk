@@ -300,9 +300,7 @@ $(call inherit-product, vendor/qcom/opensource/usb/vendor_product.mk)
 PRODUCT_PACKAGES += \
     vndservicemanager
 
-# Vibrator
-PRODUCT_PACKAGES += \
-    vendor.qti.hardware.vibrator.service
+# Vibrator: serviço de fábrica do ROG 6 (AAC RichTap), vem dos blobs
 
 # Wifi
 PRODUCT_PACKAGES += \
