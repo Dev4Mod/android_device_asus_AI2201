@@ -932,8 +932,6 @@ vendor/etc/res/images/charger/Hyper-charging_65_battery_full_CN.png
 vendor/etc/res/images/charger/Hyper-charging_65_battery_full_JP.png
 vendor/etc/res/images/charger/Hyper-charging_65_battery_full_TW.png
 vendor/etc/res/images/charger/OverTempBattery.png
-vendor/etc/res/images/charger/battery_fail.png
-vendor/etc/res/images/charger/battery_scale.png
 vendor/etc/sap.conf
 vendor/etc/sec_config
 vendor/etc/seccomp_policy/atfwd@2.0.policy
@@ -2863,7 +2861,6 @@ vendor/etc/init/init.asus.display.rc
 vendor/etc/init/init.asus.hdcp.rc
 vendor/etc/init/init.asus.keypad.rc
 vendor/etc/init/init.aw869xx.rc
-vendor/etc/init/init.qti.display_boot.rc
 vendor/etc/init/netutild.rc
 vendor/etc/init/rttutild.rc
 vendor/etc/init/vendor.asus.hardware.vibratorcontrol@1.0-service.rc
@@ -3075,7 +3072,6 @@ vendor/firmware/slpi_8450
 vendor/firmware/snt8155_v0.bin
 vendor/firmware/snt8155_v1.bin
 vendor/firmware/snt8155_v2.bin
-vendor/firmware/wlan/qca_cld/qca6490/WCNSS_qcom_cfg.ini
 vendor/firmware_dallas/CAMERA_ICP.b00
 vendor/firmware_dallas/CAMERA_ICP.b01
 vendor/firmware_dallas/CAMERA_ICP.b02
