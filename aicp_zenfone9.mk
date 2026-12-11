@@ -34,7 +34,7 @@ TARGET_SCREEN_HEIGHT=2400
 $(call inherit-product, vendor/aicp/config/common_full_phone.mk)
 
 # Inherit from hardware-specific part of the product configuration
-$(call inherit-product, device/asus/zenfone9/device.mk)
+$(call inherit-product, device/asus/AI2201/device.mk)
 
 # Discard inherited values and use our own instead.
 PRODUCT_DEVICE := zenfone9

@@ -18,7 +18,7 @@
 # device-specific aspects (drivers) with a device-agnostic
 # product configuration (apps).
 #
-DEVICE_PATH := device/asus/zenfone9
+DEVICE_PATH := device/asus/AI2201
 
 BOARD_VENDOR := asus
 

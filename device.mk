@@ -19,7 +19,7 @@
 # device-specific aspects (drivers) with a device-agnostic
 # product configuration (apps).
 #
-$(call inherit-product, vendor/asus/zenfone9/zenfone9-vendor.mk)
+$(call inherit-product, vendor/asus/AI2201/AI2201-vendor.mk)
 $(call inherit-product-if-exists, vendor/images/asus/zf9/zf9-app.mk)
 
 # fusefs / disable sdcardfs usage
@@ -30,14 +30,14 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/updatable_apex.mk)
 
 # Prebuilt Kernel Binary
 TARGET_KERNEL_VERSION := 5.10
-TARGET_KERNEL_DIR ?= device/asus/zenfone9-kernel
-TARGET_PREBUILT_KERNEL := device/asus/zenfone9-kernel/Image
+TARGET_KERNEL_DIR ?= device/asus/AI2201-kernel
+TARGET_PREBUILT_KERNEL := device/asus/AI2201-kernel/Image
 LOCAL_KERNEL := $(TARGET_KERNEL_DIR)/Image
 PRODUCT_COPY_FILES += \
     $(LOCAL_KERNEL):kernel
 
 # Prebuilt Kernel Headers
-TARGET_BOARD_KERNEL_HEADERS ?= device/asus/zenfone9-kernel/kernel-headers
+TARGET_BOARD_KERNEL_HEADERS ?= device/asus/AI2201-kernel/kernel-headers
 
 # Overlays
 DEVICE_PACKAGE_OVERLAYS += \
@@ -211,11 +211,11 @@ PRODUCT_PACKAGES += \
 
 # Prebuilt
 PRODUCT_COPY_FILES += \
-    $(call find-copy-subdir-files,*,device/asus/zenfone9/prebuilt/product,product) \
-    $(call find-copy-subdir-files,*,device/asus/zenfone9/prebuilt/root,recovery/root) \
-    $(call find-copy-subdir-files,*,device/asus/zenfone9/prebuilt/system,system) \
-    $(call find-copy-subdir-files,*,device/asus/zenfone9/prebuilt/system_ext,system_ext) \
-    $(call find-copy-subdir-files,*,device/asus/zenfone9/prebuilt/vendor,vendor)
+    $(call find-copy-subdir-files,*,device/asus/AI2201/prebuilt/product,product) \
+    $(call find-copy-subdir-files,*,device/asus/AI2201/prebuilt/root,recovery/root) \
+    $(call find-copy-subdir-files,*,device/asus/AI2201/prebuilt/system,system) \
+    $(call find-copy-subdir-files,*,device/asus/AI2201/prebuilt/system_ext,system_ext) \
+    $(call find-copy-subdir-files,*,device/asus/AI2201/prebuilt/vendor,vendor)
 
 # Properties
 BOARD_PROPERTY_OVERRIDES_SPLIT_ENABLED := true
