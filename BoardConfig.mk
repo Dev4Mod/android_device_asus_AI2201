@@ -79,6 +79,9 @@ BOARD_ANT_WIRELESS_DEVICE := "qualcomm-hidl"
 # que instalariam libagmclient/libar-pal/plugins nos mesmos caminhos dos blobs
 USE_DEVICE_SPECIFIC_AUDIO := true
 DEVICE_SPECIFIC_AUDIO_PATH := $(DEVICE_PATH)/audio
+# O sound trigger também é o de fábrica (sound_trigger.primary.taro): desliga o st-hal-ar,
+# que depende do libar-pal compilado
+TARGET_USES_QCOM_AUDIO_AR := false
 USE_XML_AUDIO_POLICY_CONF := 1
 AUDIO_FEATURE_ENABLED_COMPRESS_VOIP := true
 AUDIO_FEATURE_ENABLED_EXTN_FORMATS := true
