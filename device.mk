@@ -102,6 +102,16 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/audio/audio_effects.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio/sku_cape/audio_effects.xml \
     $(LOCAL_PATH)/audio/bluetooth_hearing_aid_audio_policy_configuration.xml:$(TARGET_COPY_OUT_VENDOR)/etc/bluetooth_hearing_aid_audio_policy_configuration.xml
 
+# Audio (compilados de hardware/qcom-caf/sm8450)
+PRODUCT_PACKAGES += \
+    audioadsprpcd
+
+# IPACM (compilados de hardware/qcom-caf/sm8450/data-ipa-cfg-mgr)
+PRODUCT_PACKAGES += \
+    ipacm \
+    IPACM_cfg.xml \
+    IPACM_Filter_cfg.xml
+
 # Biometric
 PRODUCT_PACKAGES += \
     android.hardware.biometrics.fingerprint@2.1-service
