@@ -686,4 +686,105 @@
         <fqname>@1.0::ISlaService/default</fqname>
     </hal>
     <kernel target-level="6"/>
+    <!-- AI2201 (ROG Phone 6): HALs da ASUS do manifest de fábrica -->
+    <hal format="hidl">
+        <name>vendor.asus.hardware.vibratorcontrol</name>
+        <transport>hwbinder</transport>
+        <version>1.0</version>
+        <interface>
+            <name>IVibratorcontrol</name>
+            <instance>default</instance>
+        </interface>
+        <fqname>@1.0::IVibratorcontrol/default</fqname>
+    </hal>
+    <hal format="hidl">
+        <name>vendor.asus.wifi.netutil</name>
+        <transport>hwbinder</transport>
+        <version>1.1</version>
+        <interface>
+            <name>IWifiNetUtil</name>
+            <instance>default</instance>
+        </interface>
+        <fqname>@1.1::IWifiNetUtil/default</fqname>
+    </hal>
+    <hal format="hidl">
+        <name>vendor.asus.wifi.rttutil</name>
+        <transport>hwbinder</transport>
+        <version>1.0</version>
+        <interface>
+            <name>IWifiRttUtil</name>
+            <instance>default</instance>
+        </interface>
+        <fqname>@1.0::IWifiRttUtil/default</fqname>
+    </hal>
+    <hal format="hidl">
+        <name>vendor.ims.airtrigger</name>
+        <transport>hwbinder</transport>
+        <version>1.2</version>
+        <interface>
+            <name>IAirTrigger</name>
+            <instance>default</instance>
+        </interface>
+        <fqname>@1.2::IAirTrigger/default</fqname>
+    </hal>
+    <hal format="hidl">
+        <name>vendor.ims.asusgeneralhidl</name>
+        <transport>hwbinder</transport>
+        <version>1.0</version>
+        <interface>
+            <name>IAsusGeneralHIDLE</name>
+            <instance>default</instance>
+        </interface>
+        <fqname>@1.0::IAsusGeneralHIDLE/default</fqname>
+    </hal>
+    <hal format="hidl">
+        <name>vendor.ims.glovemode</name>
+        <transport>hwbinder</transport>
+        <version>1.0</version>
+        <interface>
+            <name>IGloveMode</name>
+            <instance>default</instance>
+        </interface>
+        <fqname>@1.0::IGloveMode/default</fqname>
+    </hal>
+    <hal format="hidl">
+        <name>vendor.ims.wifiantennamode</name>
+        <transport>hwbinder</transport>
+        <version>1.0</version>
+        <interface>
+            <name>IWifiantennamode</name>
+            <instance>default</instance>
+        </interface>
+        <fqname>@1.0::IWifiantennamode/default</fqname>
+    </hal>
+    <hal format="hidl">
+        <name>vendor.ims.zenmotion</name>
+        <transport>hwbinder</transport>
+        <version>1.0</version>
+        <interface>
+            <name>IZenMotion</name>
+            <instance>default</instance>
+        </interface>
+        <fqname>@1.0::IZenMotion/default</fqname>
+    </hal>
+    <hal format="hidl">
+        <name>vendor.nxp.nxpnfclegacy</name>
+        <transport>hwbinder</transport>
+        <version>1.0</version>
+        <interface>
+            <name>INxpNfcLegacy</name>
+            <instance>default</instance>
+        </interface>
+        <fqname>@1.0::INxpNfcLegacy/default</fqname>
+    </hal>
+    <hal format="hidl">
+        <name>vendor.qti.hardware.auralight</name>
+        <transport>hwbinder</transport>
+        <version>1.0</version>
+        <interface>
+            <name>IAuraLight</name>
+            <instance>default</instance>
+        </interface>
+        <fqname>@1.0::IAuraLight/default</fqname>
+    </hal>
 </manifest>
