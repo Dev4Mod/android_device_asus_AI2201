@@ -40,6 +40,8 @@ lib_fixups: lib_fixups_user_type = {
         'vendor.qti.hardware.camera.aon@1.0',
         'vendor.qti.hardware.camera.device@1.0',
         'vendor.qti.hardware.camera.postproc@1.0',
+        'com.dsi.ant@1.0',
+        'vendor.qti.hardware.display.demura@2.0',
     ): lib_fixup_vendor_suffix,
     (
     ): lib_fixup_remove,
