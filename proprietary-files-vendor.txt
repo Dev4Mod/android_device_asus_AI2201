@@ -3407,7 +3407,7 @@ vendor/lib64/vendor.pixelworks.hardware.display@1.0.so
 vendor/lib64/vendor.pixelworks.hardware.display@1.1.so
 vendor/lib64/vendor.pixelworks.hardware.feature@1.0.so
 vendor/lib64/vendor.qti.hardware.auralight@1.0.so
-vendor/lib64/vendor.qti.hardware.camera.aon@1.0.so
-vendor/lib64/vendor.qti.hardware.camera.device@1.0.so
-vendor/lib64/vendor.qti.hardware.camera.postproc@1.0.so
+vendor/lib64/vendor.qti.hardware.camera.aon@1.0.so;MODULE_SUFFIX=_vendor
+vendor/lib64/vendor.qti.hardware.camera.device@1.0.so;MODULE_SUFFIX=_vendor
+vendor/lib64/vendor.qti.hardware.camera.postproc@1.0.so;MODULE_SUFFIX=_vendor
 vendor/lib64/vendor.qti.hardware.display.demura@2.0.so
