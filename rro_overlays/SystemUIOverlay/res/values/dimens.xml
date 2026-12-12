@@ -18,8 +18,9 @@
 -->
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
 
-    <!-- the padding on the start of the statusbar -->
-    <dimen name="status_bar_padding_start">0px</dimen>
+    <!-- the padding on the start of the statusbar (the Zenfone 9 value of 0px relied on the
+         punch-hole cutout for spacing; ROG 6 has no cutout, so match the visual margin on the end side) -->
+    <dimen name="status_bar_padding_start">77px</dimen>
 
     <!-- the padding on the end of the statusbar -->
     <dimen name="status_bar_padding_end">30px</dimen>
