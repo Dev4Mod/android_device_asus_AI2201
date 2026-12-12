@@ -1,0 +1,7 @@
+# NFC (NXP) de fábrica. O .rc do módulo do código (hardware/nxp/nfc/pn8x) só é instalado em algumas condições;
+# este garante o serviço e, por vir depois na ordem alfabética, redefine-o com "override" quando os dois existem.
+service vendor.nfc_hal_service /vendor/bin/hw/android.hardware.nfc@1.2-service
+    override
+    class hal
+    user nfc
+    group nfc
