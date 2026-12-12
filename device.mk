@@ -211,11 +211,13 @@ PRODUCT_COPY_FILES += \
 # Properties
 BOARD_PROPERTY_OVERRIDES_SPLIT_ENABLED := true
 
-# Enable Secure Debugging
-ifneq ($(TARGET_BUILD_VARIANT),eng)
-  PRODUCT_SYSTEM_DEFAULT_PROPERTIES += ro.adb.secure=1
-  PRODUCT_DEFAULT_PROPERTY_OVERRIDES += ro.adb.secure=1
-endif
+# Bring-up (TEMPORÁRIO): adb ligado desde o boot e sem autorização, para depurar o primeiro boot.
+# Remover antes de usar a ROM no dia a dia.
+PRODUCT_SYSTEM_DEFAULT_PROPERTIES += \
+    ro.adb.secure=0 \
+    persist.sys.usb.config=adb
+PRODUCT_PRODUCT_PROPERTIES += \
+    persist.sys.usb.config=adb
 
 # QMI
 PRODUCT_PACKAGES += \
