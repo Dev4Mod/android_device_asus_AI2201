@@ -3454,3 +3454,7 @@ vendor/lib/libqservice.so;MODULE_SUFFIX=_vendor
 vendor/lib/libsdmutils.so;MODULE_SUFFIX=_vendor
 vendor/bin/audioadsprpcd
 vendor/etc/init/vendor.qti.audio-adsprpc-service.rc
+vendor/lib/vendor.qti.hardware.AGMIPC@1.0.so
+vendor/lib/vendor.qti.hardware.pal@1.0.so
+vendor/lib64/vendor.qti.hardware.AGMIPC@1.0.so
+vendor/lib64/vendor.qti.hardware.pal@1.0.so
