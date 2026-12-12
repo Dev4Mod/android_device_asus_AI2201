@@ -131,6 +131,8 @@ DEVICE_FRAMEWORK_MANIFEST_FILE += $(DEVICE_PATH)/manifest/framework_manifest.xml
 DEVICE_MANIFEST_FILE += $(DEVICE_PATH)/manifest/manifest_cape.xml
 # Composer de fábrica da ASUS (Iris): HALs de display declarados no manifest do aparelho
 DEVICE_MANIFEST_FILE += $(DEVICE_PATH)/manifest/display_composer_asus.xml
+# Vibração de fábrica (RichTap): o binário de fábrica substitui o do código, que levava o fragmento VINTF junto
+DEVICE_MANIFEST_FILE += $(DEVICE_PATH)/manifest/vibrator_asus.xml
 DEVICE_MATRIX_FILE += $(DEVICE_PATH)/manifest/compatibility_matrix.xml
 
 # Kernel
