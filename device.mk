@@ -213,10 +213,9 @@ BOARD_PROPERTY_OVERRIDES_SPLIT_ENABLED := true
 
 # Bring-up (TEMPORÁRIO): adb ligado desde o boot e sem autorização, para depurar o primeiro boot.
 # Remover antes de usar a ROM no dia a dia.
-PRODUCT_SYSTEM_DEFAULT_PROPERTIES += \
-    ro.adb.secure=0 \
-    persist.sys.usb.config=adb
+# (no build.prop da product, carregado por último: o gerador da crDroid já põe ro.adb.secure=1 no system)
 PRODUCT_PRODUCT_PROPERTIES += \
+    ro.adb.secure=0 \
     persist.sys.usb.config=adb
 
 # QMI
