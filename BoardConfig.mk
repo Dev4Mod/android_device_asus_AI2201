@@ -147,6 +147,8 @@ BOARD_MKBOOTIMG_ARGS += --header_version $(BOARD_BOOT_HEADER_VERSION)
 BOARD_KERNEL_CMDLINE := \
     msm_geni_serial.con_enabled=0 \
     firmware_class.path=/vendor/firmware_dallas
+# TEMPORÁRIO (bring-up): SELinux permissivo para depurar o primeiro boot. Remover depois.
+BOARD_KERNEL_CMDLINE += androidboot.selinux=permissive
 
 BOARD_BOOTCONFIG := \
     androidboot.hardware=qcom \
