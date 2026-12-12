@@ -136,11 +136,7 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.memtrack-service
 
 -include hardware/qcom-caf/sm8450/display/config/display-board.mk
-PRODUCT_PACKAGES += \
-    android.hardware.graphics.mapper@4.0-impl-qti-display \
-    vendor.qti.hardware.display.allocator-service \
-    vendor.qti.hardware.display.composer-service \
-    vendor.qti.hardware.display.demura-service
+# Composer/allocator/mapper/demura: de fábrica (blobs), integrados ao Pixelworks Iris do ROG 6
 
 # DRM
 PRODUCT_PACKAGES += \

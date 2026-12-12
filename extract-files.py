@@ -63,6 +63,22 @@ lib_fixups: lib_fixups_user_type = {
         'libvolumelistener',
         'vendor.qti.hardware.AGMIPC@1.0-impl',
         'vendor.qti.hardware.pal@1.0-impl',
+        'android.hardware.graphics.mapper@4.0-impl-qti-display',
+        'libdisplayconfig.qti',
+        'libdisplaydebug',
+        'libdrmutils',
+        'libfilefinder',
+        'libgpu_tonemapper',
+        'libgralloc.qti',
+        'libgralloccore',
+        'libgrallocutils',
+        'libhistogram',
+        'libqdMetaData',
+        'libqdutils',
+        'libqservice',
+        'libsdedrm',
+        'libsdmcore',
+        'libsdmutils',
     ): lib_fixup_vendor_suffix,
     (
     ): lib_fixup_remove,
@@ -86,6 +102,8 @@ blob_fixups: blob_fixups_user_type = {
         .add_needed('android.hardware.security.rkp-V1-ndk.so'),
     'vendor/bin/hw/vendor.qti.hardware.lights.service': blob_fixup()
         .replace_needed('android.hardware.light-V1-ndk_platform.so', 'android.hardware.light-V1-ndk.so'),
+    'vendor/bin/hw/vendor.qti.hardware.display.composer-service': blob_fixup()
+        .replace_needed('vendor.qti.hardware.display.config-V5-ndk_platform.so', 'vendor.qti.hardware.display.config-V5-ndk.so'),
     ('vendor/bin/hw/vendor.qti.hardware.vibrator.service',
      'vendor/lib64/vendor.qti.hardware.vibrator.impl.so'): blob_fixup()
         .replace_needed('android.hardware.vibrator-V2-ndk_platform.so', 'android.hardware.vibrator-V2-ndk.so'),
