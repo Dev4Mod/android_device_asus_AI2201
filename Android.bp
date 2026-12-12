@@ -47,3 +47,23 @@ mkdir {
     dir: "xrom",
     vendor: true,
 }
+
+// Interfaces HIDL de blobs de fábrica do ROG 6 (ASUS/Qualcomm) sem hidl_interface no código.
+// Necessário para o host_init_verifier aceitar as linhas "interface" dos .rc.
+prebuilt_hidl_interfaces {
+    name: "hidl_asus_AI2201_vendor_interfaces",
+    interfaces: [
+        "com.qualcomm.qti.dpm.api@1.0::IdpmQmi",
+        "vendor.asus.hardware.vibratorcontrol@1.0::IVibratorcontrol",
+        "vendor.qti.hardware.alarm@1.0::IAlarm",
+        "vendor.qti.hardware.auralight@1.0::IAuraLight",
+        "vendor.qti.hardware.dsp@1.0::IDspService",
+        "vendor.qti.hardware.factory@1.0::IFactory",
+        "vendor.qti.hardware.factory@1.1::IFactory",
+        "vendor.qti.hardware.limits@1.0::ILimits",
+        "vendor.qti.hardware.limits@1.1::ILimits",
+        "vendor.qti.hardware.qconfig@1.0::IQConfig",
+        "vendor.qti.hardware.vpp@2.0::IHidlVppService",
+        "vendor.qti.hardware.wifi.wificfr@1.0::IWificfr",
+    ],
+}
