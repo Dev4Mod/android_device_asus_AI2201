@@ -223,7 +223,7 @@ ro.surface_flinger.set_idle_timer_ms=1500
 ro.hardware.fingerprint=goodixfp
 ro.vendor.asus.phone.dual_nt_sup=5
 ro.vendor.odm.tel.endc_off=1
-ro.telephony.default_network=26,26
+ro.telephony.default_network=27,27
 ril.subscription.types=RUIM,RUIM
 persist.vendor.radio.flexmap_type=none
 persist.vendor.radio.always_send_plmn=1
@@ -271,3 +271,9 @@ vendor.camera.light_art=0:1;1:0;2:1;3:1
 
 # USB
 vendor.usb.product_string=Zenfone 9
+
+# IMS: a carrier config do AOSP/LineageOS não habilita VoLTE para várias operadoras (ex.: VIVO, que desligou
+# o 3G e depende de VoLTE para chamadas). Força a disponibilidade de VoLTE, videochamada e Wi-Fi Calling.
+persist.dbg.volte_avail_ovr=1
+persist.dbg.vt_avail_ovr=1
+persist.dbg.wfc_avail_ovr=1
