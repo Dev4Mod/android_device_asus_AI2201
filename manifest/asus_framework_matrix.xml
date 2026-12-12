@@ -33,4 +33,29 @@
             <instance>default</instance>
         </interface>
     </hal>
+    <!-- AI2201 (ROG Phone 6): HALs da ASUS presentes no manifest do vendor -->
+    <hal format="hidl" optional="true">
+        <name>vendor.asus.hardware.vibratorcontrol</name>
+        <version>1.0</version>
+        <interface>
+            <name>IVibratorcontrol</name>
+            <instance>default</instance>
+        </interface>
+    </hal>
+    <hal format="hidl" optional="true">
+        <name>vendor.ims.airtrigger</name>
+        <version>1.0-2</version>
+        <interface>
+            <name>IAirTrigger</name>
+            <instance>default</instance>
+        </interface>
+    </hal>
+    <hal format="hidl" optional="true">
+        <name>vendor.qti.hardware.auralight</name>
+        <version>1.0</version>
+        <interface>
+            <name>IAuraLight</name>
+            <instance>default</instance>
+        </interface>
+    </hal>
 </compatibility-matrix>
