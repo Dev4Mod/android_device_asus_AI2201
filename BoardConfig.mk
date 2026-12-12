@@ -124,6 +124,8 @@ DEVICE_FRAMEWORK_COMPATIBILITY_MATRIX_FILE += $(DEVICE_PATH)/manifest/vendor_fra
                                               vendor/lineage/config/device_framework_matrix.xml
 DEVICE_FRAMEWORK_MANIFEST_FILE += $(DEVICE_PATH)/manifest/framework_manifest.xml
 DEVICE_MANIFEST_FILE += $(DEVICE_PATH)/manifest/manifest_cape.xml
+# Composer de fábrica da ASUS (Iris): HALs de display declarados no manifest do aparelho
+DEVICE_MANIFEST_FILE += $(DEVICE_PATH)/manifest/display_composer_asus.xml
 DEVICE_MATRIX_FILE += $(DEVICE_PATH)/manifest/compatibility_matrix.xml
 
 # Kernel
