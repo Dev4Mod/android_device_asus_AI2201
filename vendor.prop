@@ -219,7 +219,9 @@ persist.sys.autofps.mode=2
 persist.sys.cpulimit.enable=true
 persist.sys.thermal_policy_update=1
 persist.sys.notchui.enable=1
-ro.surface_flinger.set_idle_timer_ms=1500
+# Sem troca automática de taxa ao ficar parado: neste painel cada taxa tem calibração de brilho
+# própria, e alternar entre elas causa variação visível de luminosidade.
+ro.surface_flinger.set_idle_timer_ms=0
 ro.hardware.fingerprint=goodixfp
 ro.vendor.asus.phone.dual_nt_sup=5
 ro.vendor.odm.tel.endc_off=1
