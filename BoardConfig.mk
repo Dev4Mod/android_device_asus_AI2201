@@ -74,6 +74,11 @@ BOARD_AVB_RECOVERY_ROLLBACK_INDEX_LOCATION := 1
 # ANT+
 BOARD_ANT_WIRELESS_DEVICE := "qualcomm-hidl"
 
+# Não exporta o namespace hardware/qcom-caf/sm8450: display e áudio vêm dos blobs de fábrica, e no Android 15
+# todo módulo de namespace exportado ganha regra de instalação (colidiria com os blobs). IPA e bootctrl
+# têm namespaces próprios.
+QCOM_SOONG_NAMESPACE :=
+
 # Audio
 # Pilha de áudio de fábrica (blobs ASUS): desliga os Android.mk de hardware/qcom-caf/sm8450/audio,
 # que instalariam libagmclient/libar-pal/plugins nos mesmos caminhos dos blobs

@@ -3452,3 +3452,5 @@ vendor/lib/libdisplaydebug.so;MODULE_SUFFIX=_vendor
 vendor/lib/libqdutils.so;MODULE_SUFFIX=_vendor
 vendor/lib/libqservice.so;MODULE_SUFFIX=_vendor
 vendor/lib/libsdmutils.so;MODULE_SUFFIX=_vendor
+vendor/bin/audioadsprpcd
+vendor/etc/init/vendor.qti.audio-adsprpc-service.rc
