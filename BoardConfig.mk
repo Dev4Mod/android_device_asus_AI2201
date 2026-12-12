@@ -74,18 +74,18 @@ BOARD_AVB_RECOVERY_ROLLBACK_INDEX_LOCATION := 1
 # ANT+
 BOARD_ANT_WIRELESS_DEVICE := "qualcomm-hidl"
 
-# Não exporta o namespace hardware/qcom-caf/sm8450: display e áudio vêm dos blobs de fábrica, e no Android 15
-# todo módulo de namespace exportado ganha regra de instalação (colidiria com os blobs). IPA e bootctrl
-# têm namespaces próprios.
+# Don't export the hardware/qcom-caf/sm8450 namespace: display and audio come from stock blobs, and on Android 15
+# every module in an exported namespace gets an install rule (it would collide with the blobs). IPA and bootctrl
+# have their own namespaces.
 QCOM_SOONG_NAMESPACE :=
 
 # Audio
-# Pilha de áudio de fábrica (blobs ASUS): desliga os Android.mk de hardware/qcom-caf/sm8450/audio,
+# Stock audio stack (ASUS blobs): disable the Android.mk files in hardware/qcom-caf/sm8450/audio,
 # que instalariam libagmclient/libar-pal/plugins nos mesmos caminhos dos blobs
 USE_DEVICE_SPECIFIC_AUDIO := true
 DEVICE_SPECIFIC_AUDIO_PATH := $(DEVICE_PATH)/audio
-# O sound trigger também é o de fábrica (sound_trigger.primary.taro): desliga o st-hal-ar,
-# que depende do libar-pal compilado
+# Sound trigger is stock too (sound_trigger.primary.taro): disable st-hal-ar,
+# which depends on the source-built libar-pal
 TARGET_USES_QCOM_AUDIO_AR := false
 USE_XML_AUDIO_POLICY_CONF := 1
 AUDIO_FEATURE_ENABLED_COMPRESS_VOIP := true
@@ -129,9 +129,9 @@ DEVICE_FRAMEWORK_COMPATIBILITY_MATRIX_FILE += $(DEVICE_PATH)/manifest/vendor_fra
                                               vendor/lineage/config/device_framework_matrix.xml
 DEVICE_FRAMEWORK_MANIFEST_FILE += $(DEVICE_PATH)/manifest/framework_manifest.xml
 DEVICE_MANIFEST_FILE += $(DEVICE_PATH)/manifest/manifest_cape.xml
-# Composer de fábrica da ASUS (Iris): HALs de display declarados no manifest do aparelho
+# Stock ASUS composer (Iris): display HALs declared in the device manifest
 DEVICE_MANIFEST_FILE += $(DEVICE_PATH)/manifest/display_composer_asus.xml
-# Vibração de fábrica (RichTap): o binário de fábrica substitui o do código, que levava o fragmento VINTF junto
+# Stock vibrator (RichTap): the stock binary replaces the source one, which carried the VINTF fragment
 DEVICE_MANIFEST_FILE += $(DEVICE_PATH)/manifest/vibrator_asus.xml
 DEVICE_MATRIX_FILE += $(DEVICE_PATH)/manifest/compatibility_matrix.xml
 
@@ -149,7 +149,7 @@ BOARD_MKBOOTIMG_ARGS += --header_version $(BOARD_BOOT_HEADER_VERSION)
 BOARD_KERNEL_CMDLINE := \
     msm_geni_serial.con_enabled=0 \
     firmware_class.path=/vendor/firmware_dallas
-# TEMPORÁRIO (bring-up): SELinux permissivo para depurar o primeiro boot. Remover depois.
+# TEMPORARY (bring-up): permissive SELinux to debug the first boot. Remove later.
 BOARD_KERNEL_CMDLINE += androidboot.selinux=permissive
 
 BOARD_BOOTCONFIG := \
@@ -162,8 +162,8 @@ BOARD_KERNEL_PAGESIZE := 4096
 BOARD_RAMDISK_USE_LZ4 := true
 BOARD_MOVE_GSI_AVB_KEYS_TO_VENDOR_BOOT := true
 
-# Headers do kernel pré-compilado (extraídos por prebuilt_kernel_includes; precisam também do
-# export em vendorsetup.sh, porque o soong lê a variável do ambiente)
+# Prebuilt kernel headers (extracted by prebuilt_kernel_includes; they also need the
+# export in vendorsetup.sh, because soong reads the variable from the environment)
 TARGET_PREBUILT_KERNEL_HEADERS := device/asus/AI2201-kernel/kernel-headers.tar.gz
 
 # Kernel Modules
@@ -182,8 +182,8 @@ TARGET_HEALTH_CHARGING_CONTROL_CHARGING_DISABLED := 1
 TARGET_USES_NQ_NFC := true
 
 # Partitions
-# Espaço livre para pacotes de GApps instalados pelo recovery (a condição ROM_BUILDTYPE da Omni
-# nunca é verdadeira na crDroid, então os tamanhos ficam fixos)
+# Free space for GApps packages flashed from recovery (the Omni ROM_BUILDTYPE condition
+# is never true on crDroid, so the sizes are fixed)
 BOARD_PRODUCTIMAGE_EXTFS_INODE_COUNT := -1
 BOARD_PRODUCTIMAGE_PARTITION_RESERVED_SIZE := 1629145600
 BOARD_SYSTEMIMAGE_EXTFS_INODE_COUNT := -1
@@ -219,7 +219,7 @@ BOARD_QTI_DYNAMIC_PARTITIONS_PARTITION_LIST := \
     vendor \
     vendor_dlkm
 
-BOARD_QTI_DYNAMIC_PARTITIONS_SIZE := 9118416896 # grupo qti_dynamic_partitions do firmware de fábrica do AI2201
+BOARD_QTI_DYNAMIC_PARTITIONS_SIZE := 9118416896 # qti_dynamic_partitions group from the AI2201 stock firmware
 BOARD_SUPER_PARTITION_GROUPS := qti_dynamic_partitions
 BOARD_SUPER_PARTITION_SIZE := 9126805504
 

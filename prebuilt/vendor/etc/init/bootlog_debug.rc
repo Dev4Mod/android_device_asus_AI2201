@@ -1,5 +1,5 @@
-# TEMPORÁRIO (bring-up): grava o log do kernel e o logcat em /metadata/bootlog para depurar
-# reinícios no boot. /metadata é montada no first stage e sobrevive ao reboot. Remover depois.
+# TEMPORARY (bring-up): saves the kernel log and logcat to /metadata/bootlog to debug
+# boot loops. /metadata is mounted in first stage and survives reboots. Remove later.
 
 on post-fs
     mkdir /metadata/bootlog 0770 root root

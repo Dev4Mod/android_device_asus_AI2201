@@ -2814,7 +2814,7 @@ vendor/lib64/vendor.qti.spu@1.1.so
 vendor/lib64/vendor.qti.spu@2.0.so
 vendor/lib64/vendor.qti.voiceprint@1.0.so
 
-# AI2201 (ROG Phone 6) - arquivos específicos
+# AI2201 (ROG Phone 6) - device specific files
 vendor/bin/hw/vendor.asus.hardware.vibratorcontrol@1.0-service
 vendor/bin/hw/vendor.asus.wifi.netutil@1.1-service
 vendor/bin/hw/vendor.asus.wifi.rttutil@1.0-service
@@ -3367,7 +3367,7 @@ vendor/lib64/hw/aurasync.taro.so
 vendor/lib64/hw/vendor.asus.hardware.vibratorcontrol@1.0-impl.so
 vendor/lib64/hw/vendor.qti.hardware.auralight@1.0-impl.so
 
-# AI2201 - dependências resolvidas automaticamente (NEEDED)
+# AI2201 - automatically resolved dependencies (NEEDED)
 vendor/lib64/ese_client.so
 vendor/lib64/ese_spi_nxp.so
 vendor/lib64/hal_libnfc.so
@@ -3399,23 +3399,23 @@ vendor/lib64/vendor.pixelworks.hardware.display@1.1.so
 vendor/lib64/vendor.pixelworks.hardware.feature@1.0.so
 vendor/lib64/vendor.qti.hardware.auralight@1.0.so
 
-# AI2201 - vibração de fábrica (AAC RichTap + chip Awinic)
+# AI2201 - stock vibrator (AAC RichTap + Awinic chip)
 vendor/bin/hw/vendor.qti.hardware.vibrator.service
 vendor/lib64/libaacvibrator.so
 vendor/lib64/libqtivibratoreffect.so
 vendor/lib64/vendor.aac.hardware.richtap.vibrator-V1-ndk_platform.so
 vendor/lib64/vendor.qti.hardware.vibrator.impl.so
 
-# AI2201 - luzes de fábrica
+# AI2201 - stock lights
 vendor/bin/hw/vendor.qti.hardware.lights.service
 vendor/etc/init/vendor.qti.hardware.lights.service.rc
 vendor/etc/vintf/manifest/vendor.qti.hardware.lights.service.xml
 
-# AI2201 - odm de fábrica (config RichTap e firmware da VM confiável)
+# AI2201 - stock odm (RichTap config and trusted VM firmware)
 odm/etc/aac_richtap.config
 odm/ueventd.rc
 
-# AI2201 - pilha de display de fábrica (integração com o Pixelworks Iris)
+# AI2201 - stock display stack (Pixelworks Iris integration)
 vendor/bin/hw/vendor.qti.hardware.display.composer-service;MODULE_SUFFIX=_vendor
 vendor/bin/hw/vendor.qti.hardware.display.allocator-service;MODULE_SUFFIX=_vendor
 vendor/bin/hw/vendor.qti.hardware.display.demura-service;MODULE_SUFFIX=_vendor

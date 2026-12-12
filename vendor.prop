@@ -219,8 +219,8 @@ persist.sys.autofps.mode=2
 persist.sys.cpulimit.enable=true
 persist.sys.thermal_policy_update=1
 persist.sys.notchui.enable=1
-# Sem troca automática de taxa ao ficar parado: neste painel cada taxa tem calibração de brilho
-# própria, e alternar entre elas causa variação visível de luminosidade.
+# No automatic refresh rate drop when idle: this panel has a separate brightness calibration
+# per refresh rate, so switching between them causes a visible luminance shift.
 ro.surface_flinger.set_idle_timer_ms=0
 ro.hardware.fingerprint=goodixfp
 ro.vendor.asus.phone.dual_nt_sup=5
@@ -274,8 +274,8 @@ vendor.camera.light_art=0:1;1:0;2:1;3:1
 # USB
 vendor.usb.product_string=Zenfone 9
 
-# IMS: a carrier config do AOSP/LineageOS não habilita VoLTE para várias operadoras (ex.: VIVO, que desligou
-# o 3G e depende de VoLTE para chamadas). Força a disponibilidade de VoLTE, videochamada e Wi-Fi Calling.
+# IMS: the AOSP/LineageOS carrier config does not enable VoLTE for several carriers (e.g. carriers that
+# shut down 3G and rely on VoLTE for calls). Force VoLTE, video calling and Wi-Fi calling availability.
 persist.dbg.volte_avail_ovr=1
 persist.dbg.vt_avail_ovr=1
 persist.dbg.wfc_avail_ovr=1

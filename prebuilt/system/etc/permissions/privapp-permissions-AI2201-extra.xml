@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Permissões privilegiadas que os apps de fábrica da ASUS pedem e que o Android 15 exige na allowlist
-     (sem elas o system_server aborta no boot). -->
+<!-- Privileged permissions requested by stock ASUS apps that Android 15 requires in the allowlist
+     (without them system_server aborts during boot). -->
 <permissions>
     <privapp-permissions package="com.asus.gallery">
         <permission name="android.permission.DELETE_PACKAGES"/>

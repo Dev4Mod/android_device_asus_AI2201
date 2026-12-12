@@ -1,6 +1,6 @@
-# ROG Phone 6: vibração AAC RichTap (chip Awinic aw8697).
-# Redefine o serviço do vendor/qcom/opensource/vibrator com o ambiente do .rc de fábrica.
-# O nome do arquivo garante que ele é lido depois de vendor.qti.hardware.vibrator.service.rc.
+# ROG Phone 6: AAC RichTap haptics (Awinic aw8697 chip).
+# Redefines the vendor/qcom/opensource/vibrator service with the environment from the stock .rc.
+# The file name ensures it is parsed after vendor.qti.hardware.vibrator.service.rc.
 
 on late-fs
     chmod 0666 /dev/aw8697_haptic
