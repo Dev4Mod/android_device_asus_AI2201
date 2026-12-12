@@ -152,6 +152,10 @@ BOARD_KERNEL_PAGESIZE := 4096
 BOARD_RAMDISK_USE_LZ4 := true
 BOARD_MOVE_GSI_AVB_KEYS_TO_VENDOR_BOOT := true
 
+# Headers do kernel pré-compilado (extraídos por prebuilt_kernel_includes; precisam também do
+# export em vendorsetup.sh, porque o soong lê a variável do ambiente)
+TARGET_PREBUILT_KERNEL_HEADERS := device/asus/AI2201-kernel/kernel-headers.tar.gz
+
 # Kernel Modules
 KERNEL_MODULE_DIR := $(TARGET_KERNEL_DIR)/modules
 KERNEL_MODULES := $(wildcard $(KERNEL_MODULE_DIR)/*.ko)
