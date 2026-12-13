@@ -174,10 +174,10 @@ BOARD_VENDOR_KERNEL_MODULES := $(KERNEL_MODULES)
 TARGET_USES_NQ_NFC := true
 
 # Partitions
-# Free space for GApps packages flashed from recovery (the Omni ROM_BUILDTYPE condition
-# is never true on crDroid, so the sizes are fixed)
+# Free space left in the images for packages flashed from recovery. GApps are built in
+# (vendor/gapps), so product only keeps a small margin.
 BOARD_PRODUCTIMAGE_EXTFS_INODE_COUNT := -1
-BOARD_PRODUCTIMAGE_PARTITION_RESERVED_SIZE := 1629145600
+BOARD_PRODUCTIMAGE_PARTITION_RESERVED_SIZE := 314572800
 BOARD_SYSTEMIMAGE_EXTFS_INODE_COUNT := -1
 BOARD_SYSTEMIMAGE_PARTITION_RESERVED_SIZE := 429145600
 BOARD_SYSTEM_EXTIMAGE_EXTFS_INODE_COUNT := -1
