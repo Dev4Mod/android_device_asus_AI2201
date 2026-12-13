@@ -176,10 +176,6 @@ ro.vendor.build.asus.sku=WW
 ####################################
 debug.atrace.tags.enableflags=0
 persist.traced.enable=1
-dalvik.vm.image-dex2oat-Xms=64m
-dalvik.vm.image-dex2oat-Xmx=64m
-dalvik.vm.dex2oat-Xms=64m
-dalvik.vm.dex2oat-Xmx=512m
 dalvik.vm.usejit=true
 dalvik.vm.dexopt.secondary=true
 dalvik.vm.dexopt.thermal-cutoff=2
