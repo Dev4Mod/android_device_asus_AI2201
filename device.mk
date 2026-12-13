@@ -144,10 +144,16 @@ PRODUCT_PACKAGES += \
     fastbootd
 
 
+# Bluetooth audio (AIDL; the stock HIDL 2.0 provider is not allowed at FCM level 7)
+PRODUCT_PACKAGES += \
+    android.hardware.bluetooth.audio-impl \
+    audio.bluetooth.default \
+    libbluetooth_audio_session
+
 # Health
 PRODUCT_PACKAGES += \
-    android.hardware.health@2.1-impl-qti \
-    android.hardware.health@2.1-service
+    android.hardware.health-service.qti \
+    android.hardware.health-service.qti_recovery
 
 # Health for charing control
 PRODUCT_PACKAGES += \

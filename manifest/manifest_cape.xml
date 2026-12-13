@@ -9,7 +9,7 @@
         zenmotion.xml
         asusgeneral.xml
 -->
-<manifest version="4.0" type="device" target-level="6">
+<manifest version="4.0" type="device" target-level="7">
     <hal format="hidl">
         <name>android.hardware.audio</name>
         <transport>hwbinder</transport>
@@ -39,16 +39,6 @@
             <instance>default</instance>
         </interface>
         <fqname>@1.0::IBluetoothHci/default</fqname>
-    </hal>
-    <hal format="hidl">
-        <name>android.hardware.bluetooth.audio</name>
-        <transport>hwbinder</transport>
-        <version>2.0</version>
-        <interface>
-            <name>IBluetoothAudioProvidersFactory</name>
-            <instance>default</instance>
-        </interface>
-        <fqname>@2.0::IBluetoothAudioProvidersFactory/default</fqname>
     </hal>
     <hal format="hidl">
         <name>android.hardware.camera.provider</name>
@@ -685,7 +675,6 @@
         </interface>
         <fqname>@1.0::ISlaService/default</fqname>
     </hal>
-    <kernel target-level="6"/>
     <!-- AI2201 (ROG Phone 6): ASUS HALs from the stock manifest -->
     <hal format="hidl">
         <name>vendor.asus.hardware.vibratorcontrol</name>
