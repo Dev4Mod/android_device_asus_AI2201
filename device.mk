@@ -85,6 +85,10 @@ PRODUCT_PACKAGES += \
     android.hardware.atrace@1.0-service
 
 # Audio
+# Use the AOSP audio HAL service instead of the stock one: besides the HIDL audio interfaces it
+# loads android.hardware.bluetooth.audio-impl and registers the AIDL Bluetooth audio provider,
+# which the Bluetooth stack waits for while turning on.
+$(call soong_config_set,android_hardware_audio,run_64bit,true)
 PRODUCT_PACKAGES += \
     android.hardware.audio@7.0-impl \
     android.hardware.audio.effect@7.0-impl \
