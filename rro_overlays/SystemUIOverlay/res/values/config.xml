@@ -32,4 +32,45 @@
          multi-camera that also reports the flash unit. -->
     <string name="config_flashlightCameraId" translatable="false">0</string>
 
+    <!-- Under-display fingerprint: the panel HBM is raised only while a finger is on the sensor,
+         so dim the rest of the screen at that time only, leaving the illuminated spot bright.
+         Brightness-to-alpha table from the stock fingerprint UI. -->
+    <bool name="config_udfpsFrameworkDimming">true</bool>
+    <bool name="config_udfpsDimOnlyWhileIlluminated">true</bool>
+    <string-array name="config_udfpsDimmingBrightnessAlphaArray" translatable="false">
+        <item>0,238</item>
+        <item>1,231</item>
+        <item>2,229</item>
+        <item>3,226</item>
+        <item>4,224</item>
+        <item>6,218</item>
+        <item>8,213</item>
+        <item>10,209</item>
+        <item>15,201</item>
+        <item>25,190</item>
+        <item>35,181</item>
+        <item>45,174</item>
+        <item>55,168</item>
+        <item>65,161</item>
+        <item>75,153</item>
+        <item>85,147</item>
+        <item>95,141</item>
+        <item>105,135</item>
+        <item>115,130</item>
+        <item>125,125</item>
+        <item>135,120</item>
+        <item>145,115</item>
+        <item>155,110</item>
+        <item>165,106</item>
+        <item>175,101</item>
+        <item>185,97</item>
+        <item>195,93</item>
+        <item>205,88</item>
+        <item>215,84</item>
+        <item>225,81</item>
+        <item>235,77</item>
+        <item>245,71</item>
+        <item>255,67</item>
+    </string-array>
+
 </resources>
