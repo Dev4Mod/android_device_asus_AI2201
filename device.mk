@@ -155,6 +155,10 @@ PRODUCT_PACKAGES += \
     android.hardware.health-service.qti \
     android.hardware.health-service.qti_recovery
 
+# AirTriggers (exposed to Game Space as MACRO_1 / MACRO_2 key events)
+PRODUCT_PACKAGES += \
+    airtriggerd
+
 # Lineage Health (charging control)
 # Without an explicit path the HAL keeps probing generic sysfs nodes that do not exist here and
 # never registers, which blocks system_server at boot.

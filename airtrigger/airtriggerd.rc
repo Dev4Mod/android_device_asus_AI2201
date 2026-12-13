@@ -1,0 +1,13 @@
+# AirTriggers to key events bridge, toggled from the Game Space panel.
+service airtriggerd /vendor/bin/airtriggerd
+    class late_start
+    user system
+    group system input uhid
+    disabled
+    oneshot
+
+on property:persist.sys.airtrigger_enable=1
+    start airtriggerd
+
+on property:persist.sys.airtrigger_enable=0
+    stop airtriggerd
