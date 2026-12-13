@@ -110,3 +110,6 @@
 
 # Haptics
 /dev/aw8697_haptic                                                                             u:object_r:aw_haptic_device:s0
+
+# Fingerprint HAL (under-display)
+/(vendor|system/vendor)/bin/hw/android\.hardware\.biometrics\.fingerprint@2\.3-service\.AI2201  u:object_r:hal_fingerprint_default_exec:s0

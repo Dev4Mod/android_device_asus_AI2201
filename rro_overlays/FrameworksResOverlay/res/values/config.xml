@@ -591,9 +591,6 @@
     <!-- Whether the device enable the non-standalone (NSA) mode of 5G NR.-->
     <bool name="config_telephony5gNonStandalone">true</bool>
 
-    <!-- Indicates whether device has a power button fingerprint sensor. -->
-    <bool name="config_is_powerbutton_fps" translatable="false" >true</bool>
-
     <!-- Specify if the fingerprint hardware support gestures-->
     <bool name="config_fingerprintSupportsGestures">true</bool>
 
@@ -603,19 +600,15 @@
     <!-- BurnIn protection. This should be enabled on devices that have OLED displays -->
     <bool name="config_enableBurnInProtection">true</bool>
 
-    <!-- An array of arrays of side fingerprint sensor properties relative to each display.
-     Note: this value is temporary and is expected to be queried directly
-     from the HAL in the future. -->
-    <array name="config_sfps_sensor_props" translatable="false">
-        <item>@array/config_sfps_sensor_props_0</item>
-    </array>
+    <!-- Under-display (optical) fingerprint sensor, in pixels: center X, center Y, radius -->
+    <integer-array name="config_udfps_sensor_props" translatable="false">
+        <item>540</item>
+        <item>1714</item>
+        <item>110</item>
+    </integer-array>
 
-    <array name="config_sfps_sensor_props_0" translatable="false">
-        <item>local:4630947220766978690</item> <!--item>displayId</item-->
-        <item>1080</item> <!--item>sensorLocationX</item-->
-        <item>1070</item> <!--item>sensorLocationY</item-->
-        <item>125</item> <!--item>sensorRadius</item-->
-    </array>
+    <!-- Allow fingerprint unlock with the screen off on UDFPS devices -->
+    <bool name="config_screen_off_udfps_enabled">true</bool>
 
     <!-- Whether or not wcg (wide color gamut) should be enabled on this device,
          we only enabled it while the device has ability of mixed color spaces composition -->

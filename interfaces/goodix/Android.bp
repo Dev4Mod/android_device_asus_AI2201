@@ -1,0 +1,4 @@
+hidl_package_root {
+    name: "vendor.goodix.hardware.biometrics.fingerprint",
+    path: "device/asus/AI2201/interfaces/goodix/biometrics/fingerprint",
+}

@@ -108,9 +108,9 @@ PRODUCT_PACKAGES += \
     IPACM_cfg.xml \
     IPACM_Filter_cfg.xml
 
-# Biometric
+# Biometric (under-display Goodix sensor; the 2.3 service adds finger down/up handling)
 PRODUCT_PACKAGES += \
-    android.hardware.biometrics.fingerprint@2.1-service
+    android.hardware.biometrics.fingerprint@2.3-service.AI2201
 
 # Boot control
 PRODUCT_PACKAGES += \

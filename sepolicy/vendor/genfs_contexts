@@ -105,3 +105,6 @@ genfscon sysfs /devices/platform/soc/990000.i2c/i2c-2/2-0038/fts_game_mode      
 # Wakeup sources: speaker amplifier and grip sensor
 genfscon sysfs /devices/platform/soc/988000.i2c/i2c-9/9-0031/wakeup                          u:object_r:sysfs_wakeup:s0
 genfscon sysfs /devices/platform/soc/98c000.i2c/i2c-1/1-002c/wakeup                          u:object_r:sysfs_wakeup:s0
+
+# Fingerprint HBM
+genfscon proc /globalHbm                                                                     u:object_r:asus_display_proc_exec:s0
