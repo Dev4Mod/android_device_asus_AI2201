@@ -222,6 +222,9 @@ persist.sys.notchui.enable=1
 # No automatic refresh rate drop when idle: this panel has a separate brightness calibration
 # per refresh rate, so switching between them causes a visible luminance shift.
 ro.surface_flinger.set_idle_timer_ms=0
+# Do not pick the refresh rate from layer content either, for the same reason: the panel stays at
+# the highest rate allowed by the refresh rate settings.
+ro.surface_flinger.use_content_detection_for_refresh_rate=false
 ro.hardware.fingerprint=goodixfp
 ro.vendor.asus.phone.dual_nt_sup=5
 ro.vendor.odm.tel.endc_off=1
