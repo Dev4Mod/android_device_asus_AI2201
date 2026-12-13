@@ -108,3 +108,6 @@ genfscon sysfs /devices/platform/soc/98c000.i2c/i2c-1/1-002c/wakeup             
 
 # Fingerprint HBM
 genfscon proc /globalHbm                                                                     u:object_r:asus_display_proc_exec:s0
+
+# Charger wakeup source
+genfscon sysfs /devices/platform/soc/soc:qcom,pmic_glink/soc:qcom,pmic_glink:richtek,rt-charger/power_supply/rt-chg/wakeup u:object_r:sysfs_wakeup:s0

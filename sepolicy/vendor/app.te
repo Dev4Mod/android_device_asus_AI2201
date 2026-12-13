@@ -1,3 +1,4 @@
 # Stock ASUS apps (Dirac, Gallery, ...) read the ASUS vendor properties
 get_prop(appdomain, vendor_asus_prop)
 dontaudit appdomain vendor_system_prop:file { getattr map open read };
+dontaudit appdomain vendor_hal_qspmhal_default:binder call;

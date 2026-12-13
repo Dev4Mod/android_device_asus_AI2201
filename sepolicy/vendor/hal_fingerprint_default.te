@@ -16,3 +16,7 @@ set_prop(hal_fingerprint_default, vendor_gx_fpd_prop)
 
 # Raise the panel HBM while a finger is on the under-display sensor
 allow hal_fingerprint_default asus_display_proc_exec:file w_file_perms;
+
+# The Goodix module looks up the QTI perf HAL for boosts while matching
+allow hal_fingerprint_default vendor_hal_perf_hwservice:hwservice_manager find;
+set_prop(hal_fingerprint_default, vendor_asus_prop)
