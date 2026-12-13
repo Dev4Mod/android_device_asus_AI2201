@@ -3393,6 +3393,14 @@ vendor/lib64/vendor.pixelworks.hardware.display@1.1.so
 vendor/lib64/vendor.pixelworks.hardware.feature@1.0.so
 vendor/lib64/vendor.qti.hardware.auralight@1.0.so
 
+# AI2201 - HIDL vibrator 1.x interfaces (removed from source in Android 17, used by vibratorcontrol)
+vendor/lib/android.hardware.vibrator@1.0.so
+vendor/lib/android.hardware.vibrator@1.1.so
+vendor/lib/android.hardware.vibrator@1.2.so
+vendor/lib64/android.hardware.vibrator@1.0.so
+vendor/lib64/android.hardware.vibrator@1.1.so
+vendor/lib64/android.hardware.vibrator@1.2.so
+
 # AI2201 - stock vibrator (AAC RichTap + Awinic chip)
 vendor/bin/hw/vendor.qti.hardware.vibrator.service
 vendor/lib64/libaacvibrator.so
