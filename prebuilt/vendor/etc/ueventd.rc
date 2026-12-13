@@ -507,3 +507,4 @@ subsystem mem_buf_vm
 
 # Charger (Lineage Health charging control)
 /sys/class/asuslib charging_suspend_en 0660 system system
+/sys/class/asuslib bypass_stop_charging 0660 system system
