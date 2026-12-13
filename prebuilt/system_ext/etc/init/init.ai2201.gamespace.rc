@@ -1,0 +1,9 @@
+# Game Space integration for the ASUS ROG Phone 6.
+
+# Touch boost tile: switch the touch controller into its game mode (the stock firmware does the
+# same while a game is running).
+on property:persist.sys.touchboost_enable=1
+    write /sys/devices/platform/soc/990000.i2c/i2c-2/2-0038/fts_game_mode 1
+
+on property:persist.sys.touchboost_enable=0
+    write /sys/devices/platform/soc/990000.i2c/i2c-2/2-0038/fts_game_mode 0
