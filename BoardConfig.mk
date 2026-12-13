@@ -74,14 +74,15 @@ BOARD_AVB_RECOVERY_ROLLBACK_INDEX_LOCATION := 1
 # ANT+
 BOARD_ANT_WIRELESS_DEVICE := "qualcomm-hidl"
 
-# Don't export the hardware/qcom-caf/sm8450 namespace: display and audio come from stock blobs, and on Android 15
-# every module in an exported namespace gets an install rule (it would collide with the blobs). IPA and bootctrl
-# have their own namespaces.
-QCOM_SOONG_NAMESPACE :=
+# Don't export the hardware/qcom-caf/sm8450 namespace: display and audio come from stock blobs, and every
+# module in an exported namespace gets an install rule (it would collide with the blobs). IPA and bootctrl
+# have their own namespaces. Point it at the blob namespace instead, so modules that look up
+# libdisplayconfig.qti through it (e.g. the QTI power HAL) link against the stock library.
+QCOM_SOONG_NAMESPACE := vendor/asus/AI2201
 
 # Audio
 # Stock audio stack (ASUS blobs): disable the Android.mk files in hardware/qcom-caf/sm8450/audio,
-# que instalariam libagmclient/libar-pal/plugins nos mesmos caminhos dos blobs
+# which would install libagmclient/libar-pal/plugins at the same paths as the blobs
 USE_DEVICE_SPECIFIC_AUDIO := true
 DEVICE_SPECIFIC_AUDIO_PATH := $(DEVICE_PATH)/audio
 # Sound trigger is stock too (sound_trigger.primary.taro): disable st-hal-ar,

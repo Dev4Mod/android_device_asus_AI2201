@@ -63,7 +63,6 @@ lib_fixups: lib_fixups_user_type = {
         'vendor.qti.hardware.AGMIPC@1.0-impl',
         'vendor.qti.hardware.pal@1.0-impl',
         'android.hardware.graphics.mapper@4.0-impl-qti-display',
-        'libdisplayconfig.qti',
         'libdisplaydebug',
         'libdrmutils',
         'libfilefinder',

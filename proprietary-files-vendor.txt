@@ -3423,7 +3423,7 @@ vendor/bin/hw/vendor.qti.hardware.display.allocator-service;MODULE_SUFFIX=_vendo
 vendor/bin/hw/vendor.qti.hardware.display.demura-service;MODULE_SUFFIX=_vendor
 vendor/lib/hw/android.hardware.graphics.mapper@4.0-impl-qti-display.so;MODULE_SUFFIX=_vendor
 vendor/lib64/hw/android.hardware.graphics.mapper@4.0-impl-qti-display.so;MODULE_SUFFIX=_vendor
-vendor/lib64/libdisplayconfig.qti.so;MODULE_SUFFIX=_vendor
+vendor/lib64/libdisplayconfig.qti.so
 vendor/lib64/libdisplaydebug.so;MODULE_SUFFIX=_vendor
 vendor/lib64/libdrmutils.so;MODULE_SUFFIX=_vendor
 vendor/lib64/libfilefinder.so;MODULE_SUFFIX=_vendor
@@ -3449,7 +3449,7 @@ vendor/etc/vintf/manifest/vendor.qti.hardware.display.allocator-service.xml
 vendor/etc/vintf/manifest/vendor.qti.hardware.display.demura-service.xml
 vendor/etc/vintf/manifest/android.hardware.graphics.mapper-impl-qti-display.xml
 vendor/lib64/libpwirishalwrapper.so
-vendor/lib/libdisplayconfig.qti.so;MODULE_SUFFIX=_vendor
+vendor/lib/libdisplayconfig.qti.so
 vendor/lib/libdisplaydebug.so;MODULE_SUFFIX=_vendor
 vendor/lib/libqdutils.so;MODULE_SUFFIX=_vendor
 vendor/lib/libqservice.so;MODULE_SUFFIX=_vendor
