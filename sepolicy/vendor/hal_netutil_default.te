@@ -1,0 +1,9 @@
+# hal_netutil: ASUS vendor HIDL service
+type hal_netutil_default, domain;
+type hal_netutil_default_exec, exec_type, vendor_file_type, file_type;
+init_daemon_domain(hal_netutil_default)
+
+type hal_netutil_hwservice, hwservice_manager_type;
+hwbinder_use(hal_netutil_default)
+add_hwservice(hal_netutil_default, hal_netutil_hwservice)
+get_prop(hal_netutil_default, hwservicemanager_prop)

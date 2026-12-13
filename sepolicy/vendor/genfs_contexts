@@ -83,3 +83,18 @@ genfscon sysfs /devices/virtual/misc/msm_mp3/wakeup                             
 genfscon sysfs /devices/virtual/misc/msm_qcelp/wakeup                                                                               u:object_r:sysfs_wakeup:s0
 genfscon sysfs /devices/virtual/misc/msm_wma/wakeup                                                                                 u:object_r:sysfs_wakeup:s0
 genfscon sysfs /devices/virtual/misc/msm_wmapro/wakeup                                                                              u:object_r:sysfs_wakeup:s0
+
+# Bypass charging (Lineage health charging control)
+genfscon sysfs /class/asuslib/bypass_stop_charging                                           u:object_r:vendor_sysfs_battery_supply:s0
+
+# ASUS media flag read by sp
+genfscon sysfs /class/asuslib/set_ASUS_media                                                 u:object_r:vendor_sysfs_asuslib:s0
+
+# Grip sensor (AirTriggers)
+genfscon proc /driver/grip                                                                   u:object_r:vendor_proc_grip:s0
+
+# Light/proximity sensor control nodes
+genfscon sysfs /devices/virtual/sensors                                                      u:object_r:vendor_sysfs_sensors:s0
+
+# Vibrator
+genfscon sysfs /devices/platform/soc/a98000.i2c/i2c-6/6-005a/leds/aw_vibrator                u:object_r:vendor_sysfs_vibrator:s0

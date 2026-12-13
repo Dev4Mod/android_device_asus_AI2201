@@ -25,3 +25,10 @@ set_prop(asus_sp, vendor_asus_sp_system_prop)
 
 allow asus_sp property_socket:sock_file write;
 allow asus_sp block_device:dir search;
+
+allow asus_sp self:capability dac_override;
+allow asus_sp vendor_proc_evt:file rw_file_perms;
+allow asus_sp vendor_sysfs_asuslib:file r_file_perms;
+allow asus_sp { factory_file xrom_file }:dir r_dir_perms;
+allow asus_sp { factory_file xrom_file }:file r_file_perms;
+set_prop(asus_sp, vendor_camera_prop)

@@ -1,0 +1,9 @@
+# hal_asusgeneralhidl: ASUS vendor HIDL service
+type hal_asusgeneralhidl_default, domain;
+type hal_asusgeneralhidl_default_exec, exec_type, vendor_file_type, file_type;
+init_daemon_domain(hal_asusgeneralhidl_default)
+
+type hal_asusgeneralhidl_hwservice, hwservice_manager_type;
+hwbinder_use(hal_asusgeneralhidl_default)
+add_hwservice(hal_asusgeneralhidl_default, hal_asusgeneralhidl_hwservice)
+get_prop(hal_asusgeneralhidl_default, hwservicemanager_prop)

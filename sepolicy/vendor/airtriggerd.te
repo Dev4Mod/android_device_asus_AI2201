@@ -1,0 +1,12 @@
+# airtriggerd: AirTriggers to key events bridge
+type airtriggerd, domain;
+type airtriggerd_exec, exec_type, vendor_file_type, file_type;
+init_daemon_domain(airtriggerd)
+
+# Read the grip sensor input device and inject key events through uinput
+allow airtriggerd input_device:dir r_dir_perms;
+allow airtriggerd input_device:chr_file r_file_perms;
+allow airtriggerd uhid_device:chr_file rw_file_perms;
+
+# Turn tap detection on and off
+allow airtriggerd vendor_proc_grip:file rw_file_perms;

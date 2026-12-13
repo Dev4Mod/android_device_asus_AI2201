@@ -21,3 +21,13 @@ type vendor_goodix_data_file, file_type, data_file_type;
 
 # Thermal
 type vendor_sysfs_asuslib , fs_type, sysfs_type;
+
+# Grip sensor (AirTriggers) configuration nodes
+type vendor_proc_grip, fs_type, proc_type;
+
+# Vibrator (AWINIC) LED class node
+type vendor_sysfs_vibrator, fs_type, sysfs_type;
+
+# ASUS firmware and xrom partitions (mounted with these contexts by the stock fstab)
+type factory_file, file_type, vendor_file_type;
+type xrom_file, file_type, vendor_file_type;

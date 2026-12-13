@@ -70,3 +70,43 @@
 
 # Touch
 /(vendor|system/vendor)/bin/touch_ver.sh                                                       u:object_r:asus_touch_exec:s0
+
+# hal_airtrigger
+/(vendor|system/vendor)/bin/hw/vendor\.ims\.airtrigger@1\.[0-2]-service                     u:object_r:hal_airtrigger_default_exec:s0
+
+# hal_glovemode
+/(vendor|system/vendor)/bin/hw/vendor\.ims\.glovemode@1\.0-service                          u:object_r:hal_glovemode_default_exec:s0
+
+# hal_zenmotion
+/(vendor|system/vendor)/bin/hw/vendor\.ims\.zenmotion@1\.0-service                          u:object_r:hal_zenmotion_default_exec:s0
+
+# hal_wifiantennamode
+/(vendor|system/vendor)/bin/hw/vendor\.ims\.wifiantennamode@1\.0-service                    u:object_r:hal_wifiantennamode_default_exec:s0
+
+# hal_asusgeneralhidl
+/(vendor|system/vendor)/bin/hw/vendor\.ims\.asusgeneralhidl@1\.0-service                    u:object_r:hal_asusgeneralhidl_default_exec:s0
+
+# hal_netutil
+/(vendor|system/vendor)/bin/hw/vendor\.asus\.wifi\.netutil@1\.[01]-service                  u:object_r:hal_netutil_default_exec:s0
+
+# hal_rttutil
+/(vendor|system/vendor)/bin/hw/vendor\.asus\.wifi\.rttutil@1\.0-service                     u:object_r:hal_rttutil_default_exec:s0
+
+# hal_asusvibctrl
+/(vendor|system/vendor)/bin/hw/vendor\.asus\.hardware\.vibratorcontrol@1\.0-service         u:object_r:hal_asusvibctrl_default_exec:s0
+
+# AirTriggers bridge
+/(vendor|system/vendor)/bin/airtriggerd                                                        u:object_r:airtriggerd_exec:s0
+
+# Aura light
+/(vendor|system/vendor)/bin/hw/vendor\.qti\.hardware\.auralight@1\.0-service               u:object_r:hal_light_default_exec:s0
+
+# Display (Pixelworks Iris)
+/(vendor|system/vendor)/bin/hw/vendor\.pixelworks\.hardware\.display\.iris-service         u:object_r:hal_graphics_composer_default_exec:s0
+/(vendor|system/vendor)/bin/hw/vendor\.pixelworks\.hardware\.feature\.irisfeature-service  u:object_r:hal_graphics_composer_default_exec:s0
+
+# Firmware
+/(vendor|system/vendor)/firmware_dallas(/.*)?                                                  u:object_r:vendor_firmware_file:s0
+
+# Haptics
+/dev/aw8697_haptic                                                                             u:object_r:aw_haptic_device:s0

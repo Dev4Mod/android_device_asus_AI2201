@@ -3,3 +3,14 @@ vendor.goodix.hardware.biometrics.fingerprint::IGoodixFingerprintDaemon         
 vendor.nxp.nxpese::INxpEse                                                                                       u:object_r:hal_nfc_hwservice:s0
 vendor.nxp.nxpnfc::INxpNfc                                                                                       u:object_r:hal_nfc_hwservice:s0
 vendor.nxp.nxpnfclegacy::INxpNfcLegacy                                                             u:object_r:hal_nfc_hwservice:s0
+vendor.ims.airtrigger::IAirTrigger                                     u:object_r:hal_airtrigger_hwservice:s0
+vendor.ims.glovemode::IGloveMode                                       u:object_r:hal_glovemode_hwservice:s0
+vendor.ims.zenmotion::IZenMotion                                       u:object_r:hal_zenmotion_hwservice:s0
+vendor.ims.wifiantennamode::IWifiantennamode                           u:object_r:hal_wifiantennamode_hwservice:s0
+vendor.ims.asusgeneralhidl::IAsusGeneralHIDLE                          u:object_r:hal_asusgeneralhidl_hwservice:s0
+vendor.asus.wifi.netutil::IWifiNetUtil                                 u:object_r:hal_netutil_hwservice:s0
+vendor.asus.wifi.rttutil::IWifiRttUtil                                 u:object_r:hal_rttutil_hwservice:s0
+vendor.asus.hardware.vibratorcontrol::IVibratorcontrol                 u:object_r:hal_asusvibctrl_hwservice:s0
+vendor.qti.hardware.auralight::IAuraLight                              u:object_r:hal_light_hwservice:s0
+vendor.pixelworks.hardware.display::IIris                              u:object_r:hal_display_iris_hwservice:s0
+vendor.pixelworks.hardware.feature::IIrisFeature                       u:object_r:hal_display_iris_hwservice:s0

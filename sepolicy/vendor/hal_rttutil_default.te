@@ -1,0 +1,9 @@
+# hal_rttutil: ASUS vendor HIDL service
+type hal_rttutil_default, domain;
+type hal_rttutil_default_exec, exec_type, vendor_file_type, file_type;
+init_daemon_domain(hal_rttutil_default)
+
+type hal_rttutil_hwservice, hwservice_manager_type;
+hwbinder_use(hal_rttutil_default)
+add_hwservice(hal_rttutil_default, hal_rttutil_hwservice)
+get_prop(hal_rttutil_default, hwservicemanager_prop)

@@ -1,0 +1,11 @@
+# hal_glovemode: ASUS vendor HIDL service
+type hal_glovemode_default, domain;
+type hal_glovemode_default_exec, exec_type, vendor_file_type, file_type;
+init_daemon_domain(hal_glovemode_default)
+
+type hal_glovemode_hwservice, hwservice_manager_type;
+hwbinder_use(hal_glovemode_default)
+add_hwservice(hal_glovemode_default, hal_glovemode_hwservice)
+get_prop(hal_glovemode_default, hwservicemanager_prop)
+
+allow hal_glovemode_default vendor_proc_graphics:file rw_file_perms;

@@ -1,0 +1,13 @@
+# hal_asusvibctrl: ASUS vendor HIDL service
+type hal_asusvibctrl_default, domain;
+type hal_asusvibctrl_default_exec, exec_type, vendor_file_type, file_type;
+init_daemon_domain(hal_asusvibctrl_default)
+
+type hal_asusvibctrl_hwservice, hwservice_manager_type;
+hwbinder_use(hal_asusvibctrl_default)
+add_hwservice(hal_asusvibctrl_default, hal_asusvibctrl_hwservice)
+get_prop(hal_asusvibctrl_default, hwservicemanager_prop)
+
+allow hal_asusvibctrl_default vendor_sysfs_vibrator:dir r_dir_perms;
+allow hal_asusvibctrl_default vendor_sysfs_vibrator:file rw_file_perms;
+allow hal_asusvibctrl_default sysfs_leds:dir search;

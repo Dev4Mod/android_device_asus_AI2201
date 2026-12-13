@@ -1,0 +1,15 @@
+# hal_airtrigger: ASUS vendor HIDL service
+type hal_airtrigger_default, domain;
+type hal_airtrigger_default_exec, exec_type, vendor_file_type, file_type;
+init_daemon_domain(hal_airtrigger_default)
+
+type hal_airtrigger_hwservice, hwservice_manager_type;
+hwbinder_use(hal_airtrigger_default)
+add_hwservice(hal_airtrigger_default, hal_airtrigger_hwservice)
+get_prop(hal_airtrigger_default, hwservicemanager_prop)
+
+# Grip sensor configuration nodes and the LED class used for trigger feedback
+allow hal_airtrigger_default vendor_proc_grip:file rw_file_perms;
+allow hal_airtrigger_default sysfs_leds:dir r_dir_perms;
+allow hal_airtrigger_default sysfs_leds:file rw_file_perms;
+allow hal_airtrigger_default sysfs_leds:lnk_file read;

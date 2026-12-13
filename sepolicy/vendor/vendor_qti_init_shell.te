@@ -20,3 +20,5 @@ allow vendor_qti_init_shell vendor_ssr_prop:property_service set;
 allow vendor_qti_init_shell configfs:dir setattr;
 allow vendor_qti_init_shell vendor_sysfs_qdss_dev:file w_file_perms;
 
+
+dontaudit vendor_qti_init_shell self:capability dac_read_search;
