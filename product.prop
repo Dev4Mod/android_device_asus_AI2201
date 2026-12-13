@@ -41,3 +41,7 @@ bluetooth.profile.sap.server.enabled?=true
 
 # Show the bypass charging option in Game Space (applied through Lineage charging control)
 persist.sys.ax_chg_bypass=true
+
+# Do not cap games at 60 fps by default: on this panel the resulting refresh rate switch is visible
+# as a brightness shift, and games should follow the user's refresh rate settings instead.
+ro.surface_flinger.game_default_frame_rate_override=0
