@@ -159,7 +159,7 @@ PRODUCT_PACKAGES += \
     android.hardware.health-service.qti \
     android.hardware.health-service.qti_recovery
 
-# AirTriggers (exposed to Game Space as MACRO_1 / MACRO_2 key events)
+# AirTriggers (exposed to Game Space as F13 / F14 key events)
 PRODUCT_PACKAGES += \
     airtriggerd
 

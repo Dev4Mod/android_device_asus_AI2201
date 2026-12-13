@@ -6,9 +6,12 @@
  *
  * The grip driver reports tap gestures through an input device that encodes the gesture in
  * ABS_MT_* axes, which Android does not understand. This daemon enables tap detection on both
- * triggers, decodes those reports and re-emits them as KEY_MACRO1 (left trigger) and KEY_MACRO2
- * (right trigger) from a uinput device, so they can be mapped to screen taps (e.g. by the Game
- * Space key mapper). Tap detection is turned off again when the daemon stops.
+ * triggers, decodes those reports and re-emits them as KEY_F13 (left trigger) and KEY_F14 (right
+ * trigger) from a uinput device, so they can be mapped to screen taps (e.g. by the Game Space key
+ * mapper). Tap detection is turned off again when the daemon stops.
+ *
+ * F13/F14 are used because the framework keeps the MACRO keys for itself and never delivers them
+ * to apps, while gamepad buttons would make games believe a controller is connected.
  */
 
 #define LOG_TAG "airtriggerd"
@@ -42,7 +45,7 @@ constexpr const char* kUinputDeviceName = "AirTrigger";
 // down and 1 on release. Tap id 0 is the left trigger and tap id 1 the right one (landscape,
 // camera on the left).
 constexpr int kTapCount = 2;
-constexpr int kTapKeys[kTapCount] = {KEY_MACRO1, KEY_MACRO2};
+constexpr int kTapKeys[kTapCount] = {KEY_F13, KEY_F14};
 constexpr int kTrackingDown = 0;
 constexpr int kTrackingUp = 1;
 
