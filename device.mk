@@ -230,13 +230,6 @@ PRODUCT_COPY_FILES += \
 # Properties
 BOARD_PROPERTY_OVERRIDES_SPLIT_ENABLED := true
 
-# Bring-up (TEMPORARY): adb enabled from boot without authorization, to debug the first boot.
-# Remove before daily use.
-# (in the product build.prop, loaded last: the crDroid generator already sets ro.adb.secure=1 in system)
-PRODUCT_PRODUCT_PROPERTIES += \
-    ro.adb.secure=0 \
-    persist.sys.usb.config=adb
-
 # QMI
 PRODUCT_PACKAGES += \
     libqti_vndfwk_detect_vendor \
