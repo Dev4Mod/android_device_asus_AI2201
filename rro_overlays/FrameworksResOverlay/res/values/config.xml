@@ -603,7 +603,7 @@
     <!-- Under-display (optical) fingerprint sensor, in pixels: center X, center Y, radius -->
     <integer-array name="config_udfps_sensor_props" translatable="false">
         <item>540</item>
-        <item>1714</item>
+        <item>1874</item>
         <item>110</item>
     </integer-array>
 

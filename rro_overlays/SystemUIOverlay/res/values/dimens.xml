@@ -40,6 +40,6 @@
 
     <!-- Location on the screen of the center of the under-display fingerprint sensor -->
     <dimen name="physical_fingerprint_sensor_center_screen_location_x">540px</dimen>
-    <dimen name="physical_fingerprint_sensor_center_screen_location_y">1714px</dimen>
+    <dimen name="physical_fingerprint_sensor_center_screen_location_y">1874px</dimen>
 
 </resources>
