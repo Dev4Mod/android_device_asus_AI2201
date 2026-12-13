@@ -152,6 +152,37 @@ blob_fixups: blob_fixups_user_type = {
      'vendor/lib64/ese_spi_nxp.so',
      'vendor/lib64/nfc_nci_nxp.so'): blob_fixup()
         .add_needed('libbase_shim.so'),
+    # Stock blobs were built against the older libtinyxml2 ABI.
+    ('vendor/bin/hw/vendor.qti.camera.provider@2.7-service_64',
+     'vendor/bin/poweropt-service',
+     'vendor/lib64/camx.device@3.4-ext-impl.so',
+     'vendor/lib64/camx.device@3.5-ext-impl.so',
+     'vendor/lib64/camx.device@3.6-ext-impl.so',
+     'vendor/lib64/camx.provider@2.4-external.so',
+     'vendor/lib64/camx.provider@2.4-impl.so',
+     'vendor/lib64/camx.provider@2.4-legacy.so',
+     'vendor/lib64/camx.provider@2.5-external.so',
+     'vendor/lib64/camx.provider@2.5-legacy.so',
+     'vendor/lib64/camx.provider@2.6-legacy.so',
+     'vendor/lib64/camx.provider@2.7-legacy.so',
+     'vendor/lib64/libapengine.so',
+     'vendor/lib64/libdpps.so',
+     'vendor/lib64/liblearningmodule.so',
+     'vendor/lib64/libpowercallback.so',
+     'vendor/lib64/libpowercore.so',
+     'vendor/lib64/libpsmoptfeature.so',
+     'vendor/lib64/libsnapdragoncolor-manager.so',
+     'vendor/lib64/libstandbyfeature.so',
+     'vendor/lib64/libvendorscenariopoweroptfeature.so',
+     'vendor/lib64/libvideooptfeature.so',
+     'vendor/lib/libdpps.so',
+     'vendor/lib/libpowercallback.so',
+     'vendor/lib/libpowercore.so',
+     'vendor/lib/libpsmoptfeature.so',
+     'vendor/lib/libsnapdragoncolor-manager.so',
+     'vendor/lib/libvendorscenariopoweroptfeature.so',
+     'vendor/lib/libvideooptfeature.so'): blob_fixup()
+        .replace_needed('libtinyxml2.so', 'libtinyxml2-v34.so'),
 }  # fmt: skip
 
 module = ExtractUtilsModule(
