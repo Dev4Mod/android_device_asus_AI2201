@@ -42,4 +42,7 @@
     <dimen name="physical_fingerprint_sensor_center_screen_location_x">540px</dimen>
     <dimen name="physical_fingerprint_sensor_center_screen_location_y">1874px</dimen>
 
+    <!-- Physical size of a display pixel in microns (397.57 dpi), used to size the UDFPS icon -->
+    <item name="pixel_pitch" format="float" type="dimen">63.89</item>
+
 </resources>
