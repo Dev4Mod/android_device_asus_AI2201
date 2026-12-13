@@ -346,9 +346,6 @@ void BiometricsFingerprint::notify(const fingerprint_msg_t *msg) {
                 } else if (result == FingerprintAcquiredInfo::ACQUIRED_VENDOR && vendorCode == 1) {
                     // We don't want to inform frameworks about that.
                     ALOGD("onAcquired: Finger up");
-                    // SystemUI may hide the UDFPS overlay (e.g. after unlocking) without
-                    // reporting the finger up, so drop the HBM as soon as the sensor sees it.
-                    setGlobalHbm(false);
                 } else {
                     ALOGD("onAcquired(%d)", result);
                     if (!thisPtr->mClientCallback->onAcquired(devId, result, vendorCode).isOk()) {
@@ -382,9 +379,11 @@ void BiometricsFingerprint::notify(const fingerprint_msg_t *msg) {
             }
             break;
         case FINGERPRINT_AUTHENTICATED:
-            // The overlay goes away once authentication completes; don't leave the HBM on.
-            setGlobalHbm(false);
             if (msg->data.authenticated.finger.fid != 0) {
+                // SystemUI hides the UDFPS overlay after a successful match without reporting
+                // the finger up, so don't leave the HBM on. A rejected attempt keeps it on for
+                // the next capture while the finger is still on the sensor.
+                setGlobalHbm(false);
                 ALOGD("onAuthenticated(fid=%d, gid=%d)",
                     msg->data.authenticated.finger.fid,
                     msg->data.authenticated.finger.gid);
