@@ -7,3 +7,8 @@ type hal_rttutil_hwservice, hwservice_manager_type;
 hwbinder_use(hal_rttutil_default)
 add_hwservice(hal_rttutil_default, hal_rttutil_hwservice)
 get_prop(hal_rttutil_default, hwservicemanager_prop)
+
+# Registers a vndbinder service
+type rttutil_vndservice, vndservice_manager_type;
+vndbinder_use(hal_rttutil_default)
+add_service(hal_rttutil_default, rttutil_vndservice)

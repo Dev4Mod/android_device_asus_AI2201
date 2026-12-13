@@ -118,3 +118,6 @@ vendor.asus.virtualtherm                   u:object_r:vendor_asus_prop:s0
 vendor.atd.oem-uart                        u:object_r:vendor_asus_prop:s0
 vendor.goodix.sensor.vid                   u:object_r:vendor_gx_fpd_prop:s0
 vendor.grip.                               u:object_r:vendor_asus_prop:s0
+vendor.airtrigger.                         u:object_r:vendor_asus_prop:s0
+vendor.asus.thermalfan                     u:object_r:vendor_asus_prop:s0
+vendor.factory.adbon                       u:object_r:vendor_asus_prop:s0

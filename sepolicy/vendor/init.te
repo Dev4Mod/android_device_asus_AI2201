@@ -9,3 +9,6 @@ allow init vendor_file:file { execute };
 
 allow init asus_sp_exec:file r_file_perms;
 allow init asus_sp:process transition;
+
+# Game Space touch boost (init.ai2201.gamespace.rc)
+allow init vendor_sysfs_touch:file w_file_perms;

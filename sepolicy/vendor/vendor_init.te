@@ -31,3 +31,5 @@ set_prop(vendor_init, vendor_qcc_prop)
 set_prop(vendor_init, vendor_wifi_prop)
 dontaudit vendor_init self:capability2 block_suspend;
 dontaudit vendor_init bootloader_prop:property_service set;
+
+allow vendor_init vendor_proc_grip:file w_file_perms;
