@@ -28,4 +28,8 @@
     <!--  Flag to turn on the rendering of the above path or not  -->
     <bool name="config_enableDisplayCutoutProtection">false</bool>
 
+    <!-- The camera HAL only supports torch mode on the main physical camera, not on the logical
+         multi-camera that also reports the flash unit. -->
+    <string name="config_flashlightCameraId" translatable="false">0</string>
+
 </resources>
