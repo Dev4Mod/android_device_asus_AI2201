@@ -39,8 +39,10 @@ bluetooth.profile.pan.panu.enabled?=true
 bluetooth.profile.pbap.server.enabled?=true
 bluetooth.profile.sap.server.enabled?=true
 
-# Show the bypass charging option in Game Space (applied through Lineage charging control)
+# Show the bypass charging option in Game Space (applied through Lineage charging control).
+# The settings screen and the game panel check different properties.
 persist.sys.ax_chg_bypass=true
+persist.sys.battery_bypass_supported=true
 
 # Do not cap games at 60 fps by default: on this panel the resulting refresh rate switch is visible
 # as a brightness shift, and games should follow the user's refresh rate settings instead.
