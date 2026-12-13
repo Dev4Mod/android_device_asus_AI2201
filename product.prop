@@ -50,6 +50,9 @@ persist.sys.ax_touch_boost=true
 # Show the AirTriggers tile in the Game Space panel (starts airtriggerd)
 persist.sys.ax_airtrigger=true
 
+# Enable the Game Space controller mapper, used to map the AirTriggers to screen taps
+persist.sys.ax_mapper=true
+
 # Do not cap games at 60 fps by default: on this panel the resulting refresh rate switch is visible
 # as a brightness shift, and games should follow the user's refresh rate settings instead.
 ro.surface_flinger.game_default_frame_rate_override=0
