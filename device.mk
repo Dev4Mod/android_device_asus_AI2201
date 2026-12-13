@@ -155,9 +155,15 @@ PRODUCT_PACKAGES += \
     android.hardware.health-service.qti \
     android.hardware.health-service.qti_recovery
 
-# Health for charing control
+# Lineage Health (charging control)
+# Without an explicit path the HAL keeps probing generic sysfs nodes that do not exist here and
+# never registers, which blocks system_server at boot.
+$(call soong_config_set,lineage_health,charging_control_charging_path,/sys/class/asuslib/charging_suspend_en)
+$(call soong_config_set,lineage_health,charging_control_charging_enabled,0)
+$(call soong_config_set,lineage_health,charging_control_charging_disabled,1)
 PRODUCT_PACKAGES += \
     vendor.lineage.health-service.default
+
 # Input
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/keylayout/fts_ts.idc:system/usr/idc/fts_ts.idc \
