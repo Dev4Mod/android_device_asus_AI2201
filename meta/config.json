@@ -1,8 +1,8 @@
 {
     "model": "ROG Phone 6",
-    "pageUrl":"https://dl.omnirom.org/zenfone9",
+    "pageUrl":"",
     "make": "Asus",
     "image": "meta/device_image.jpg",
-    "state": "official",
-    "device": "zenfone9"
+    "state": "unofficial",
+    "device": "AI2201"
 }
