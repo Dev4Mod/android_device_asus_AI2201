@@ -38,3 +38,6 @@ bluetooth.profile.pan.nap.enabled?=true
 bluetooth.profile.pan.panu.enabled?=true
 bluetooth.profile.pbap.server.enabled?=true
 bluetooth.profile.sap.server.enabled?=true
+
+# Show the bypass charging option in Game Space (applied through Lineage charging control)
+persist.sys.ax_chg_bypass=true
