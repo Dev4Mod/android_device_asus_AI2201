@@ -122,3 +122,19 @@ vendor.airtrigger.                         u:object_r:vendor_asus_prop:s0
 vendor.asus.thermalfan                     u:object_r:vendor_asus_prop:s0
 vendor.factory.adbon                       u:object_r:vendor_asus_prop:s0
 vendor.atd.unlocked.ready                  u:object_r:vendor_asus_prop:s0
+
+# Device information properties set by sp
+vendor.atd.                                u:object_r:vendor_asus_prop:s0
+vendor.asus.build.                         u:object_r:vendor_asus_prop:s0
+vendor.asus.mediaflag                      u:object_r:vendor_asus_prop:s0
+vendor.debug.update.deviceinfo.result      u:object_r:vendor_asus_prop:s0
+ro.vendor.atd.                             u:object_r:vendor_asus_prop:s0
+ro.vendor.asus.product.                    u:object_r:vendor_asus_prop:s0
+ro.vendor.build.csc.version                u:object_r:vendor_asus_prop:s0
+ro.vendor.cpufreq                          u:object_r:vendor_asus_prop:s0
+ro.vendor.facebook.partnerid               u:object_r:vendor_asus_prop:s0
+persist.vendor.asus.serialno               u:object_r:vendor_asus_prop:s0
+persist.vendor.asus.no.country             u:object_r:vendor_asus_prop:s0
+
+# Bluetooth
+vendor.bluetooth.status                    u:object_r:vendor_bluetooth_prop:s0
