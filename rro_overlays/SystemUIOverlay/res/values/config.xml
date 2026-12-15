@@ -37,6 +37,7 @@
          HBM in the same frame the dim layer appears, so only the dot stands out.
          Brightness-to-alpha table from the stock UI. -->
     <bool name="config_udfpsFrameworkDimming">true</bool>
+    <bool name="config_udfpsDimPromptsWhileShown">true</bool>
     <string-array name="config_udfpsDimmingBrightnessAlphaArray" translatable="false">
         <item>0,238</item>
         <item>1,231</item>
