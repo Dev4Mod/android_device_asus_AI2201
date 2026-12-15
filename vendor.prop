@@ -243,36 +243,36 @@ drm.service.enabled=true
 # Camera
 vendor.camera.asus.system=1
 vendor.camera.expTimeMax=0
-vendor.camera.cam5.crop_region=2:0,0,4032,3024;3:562,421,3470,2603
-vendor.camera.preview_beauty=4:1;1:1;2:1;3:1;5:1
+vendor.camera.cam6.crop_region=2:0,0,4160,3120;4:672,504,3488,2616
+vendor.camera.preview_beauty=4:1;1:1;2:1;3:1;5:1;6:1
 vendor.camera.preview_portrait=4:0;1:1;2:0;3:0
-vendor.camera.cam3.video_fps=HD@60,FHD@60,4K@60,8K@24
+vendor.camera.cam4.video_fps=HD@60,FHD@60,4K@60,8K@24
 vendor.camera.cam1.video_fps=HD@60,FHD@60,4K@30
-vendor.camera.cam2.video_fps=HD@60,FHD@60,4K@60
-vendor.camera.cam5.video_fps=HD@60,FHD@60,4K@60,8K@24
-vendor.camera.dual_bokeh=4:1;1:0;2:0;3:0;5:0
-vendor.camera.lens_type=1:std;2:wid;3:std;4:vir;5:sat
+vendor.camera.cam2.video_fps=HD@60,FHD@60,4K@30
+vendor.camera.cam3.video_fps=HD@30,FHD@30
+vendor.camera.cam6.video_fps=HD@60,FHD@60,4K@30
+vendor.camera.dual_bokeh=4:0;1:0;2:0;3:0;5:1
+vendor.camera.lens_type=4:standard;1:standard;2:wide-angle;3:macro;5:virtual;6:sat
 vendor.camera.use_frame_processor=0
-vendor.camera.capture.override_max_digital_zoom=3:8
-vendor.camera.cam2.bokeh_prefer_size=2944x2208,2944x1656,2208x2208,2896x1304
-vendor.camera.cam1.max_analog_gain=binning:200.0;full:200.0
-vendor.camera.cam2.max_analog_gain=binning:200.0;full:200.0
-vendor.camera.cam3.max_analog_gain=binning:1600.0;full:396.0
+vendor.camera.capture.override_max_digital_zoom=4:8;1:8
+vendor.camera.cam2.bokeh_prefer_size=2944x2208,2944x1656,2208x2208,2924x1290
+vendor.camera.cam4.max_analog_gain=binning:1600.0;full:396.0
+vendor.camera.cam2.max_analog_gain=binning:387.5;full:387.5
+vendor.camera.cam4.stream_list=1P/2Y/1J
 vendor.camera.cam1.stream_list=1P/2Y/1J
-vendor.camera.cam2.stream_list=1P/2Y/1J
-vendor.camera.cam3.stream_list=1P/2Y/1J
-vendor.camera.cam3.exposure_time_range=100000,32000000000
-vendor.camera.cam1.exposure_time_range=100000,16000000000
-vendor.camera.cam2.exposure_time_range=100000,32000000000
-vendor.camera.cam0.eis.sup_list=HD@60,FHD@60,4K@30,4K@60,8K@24
-vendor.camera.cam3.eis.sup_list=HD@60,FHD@60,4K@30,4K@60,8K@24
-vendor.camera.cam1.eis.sup_list=HD@30,HD@60,FHD@60,4K@30
-vendor.camera.cam2.eis.sup_list=HD@30,HD@60,FHD@60,4K@60
-vendor.camera.cam5.eis.sup_list=HD@30,HD@60,FHD@60,4K@60,8K@24
-vendor.camera.eis_ois.sup_list=8K@24,4K@60,4K@30,FHD@60,FHD@30,HD@60,HD@30
-vendor.camera.fovc=0:1;1:1;2:1;3:1;4:1;5:1
-vendor.camera.night=1:1;2:1;3:1;5:1
-vendor.camera.light_art=0:1;1:0;2:1;3:1
+vendor.camera.cam4.exposure_time_range=100000,32000000000
+vendor.camera.cam1.exposure_time_range=100000,32000000000
+vendor.camera.cam2.exposure_time_range=100000,16000000000
+vendor.camera.cam3.exposure_time_range=100000,16000000000
+vendor.camera.cam0.eis.sup_list=8K@24,4K@60,4K@30,FHD@60,FHD@30,HD@60,HD@30
+vendor.camera.cam4.eis.sup_list=8K@24,4K@60,4K@30,FHD@60,FHD@30,HD@60,HD@30
+vendor.camera.cam1.eis.sup_list=4K@30,FHD@60,FHD@30,HD@60,HD@30
+vendor.camera.cam2.eis.sup_list=4K@30,FHD@60,FHD@30,HD@60,HD@30
+vendor.camera.cam3.eis.sup_list=FHD@30,HD@60,HD@30
+vendor.camera.cam6.eis.sup_list=8K@24,4K@60,4K@30,FHD@60,FHD@30,HD@60,HD@30
+vendor.camera.fovc=0:1;1:1;2:1;3:1;4:1;5:1;6:1
+vendor.camera.night=4:1;1:1;2:1;3:0;6:1
+vendor.camera.light_art=0:1;1:0;2:1;3:1;4:1
 
 # USB
 vendor.usb.product_string=ROG Phone 6
@@ -285,3 +285,9 @@ persist.dbg.wfc_avail_ovr=1
 
 # Tag the UDFPS dim layer and illumination dot for the display HAL
 ro.surface_flinger.udfps_qti_layer_types=true
+
+# Tell the camera HAL which app opened the camera
+ro.camera.client_package_property=vendor.camera.set.apk.usingname
+
+# The camera HAL fails to configure preview streams shared with a video encoder otherwise
+ro.camera.hal_hide_preview_encoder_usage=true

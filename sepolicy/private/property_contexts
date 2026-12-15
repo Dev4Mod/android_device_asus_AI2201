@@ -1,1 +1,3 @@
 ro.surface_flinger.udfps_qti_layer_types u:object_r:surfaceflinger_prop:s0 exact bool
+ro.camera.client_package_property u:object_r:camera_config_prop:s0 exact string
+ro.camera.hal_hide_preview_encoder_usage u:object_r:camera_config_prop:s0 exact bool
