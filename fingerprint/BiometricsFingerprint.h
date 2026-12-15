@@ -17,6 +17,7 @@
 #ifndef ANDROID_HARDWARE_BIOMETRICS_FINGERPRINT_V2_3_BIOMETRICSFINGERPRINT_H
 #define ANDROID_HARDWARE_BIOMETRICS_FINGERPRINT_V2_3_BIOMETRICSFINGERPRINT_H
 
+#include <atomic>
 #include <log/log.h>
 #include <android/log.h>
 #include <hardware/hardware.h>
@@ -83,6 +84,8 @@ private:
     fingerprint_device_t *mDevice;
     sp<IGoodixFingerprintDaemon> mGoodixFingerprintDaemon;
     concurrent_queue<unsigned int> mCmdQueue;
+    std::atomic<uint32_t> mTouchId{0};
+    std::atomic<bool> mFingerDown{false};
 };
 
 }  // namespace implementation

@@ -32,11 +32,11 @@
          multi-camera that also reports the flash unit. -->
     <string name="config_flashlightCameraId" translatable="false">0</string>
 
-    <!-- Under-display fingerprint: the panel HBM is raised only while a finger is on the sensor,
-         so dim the rest of the screen at that time only, leaving the illuminated spot bright.
-         Brightness-to-alpha table from the stock fingerprint UI. -->
+    <!-- Under-display fingerprint: SurfaceFlinger tags the dim layer and the illumination dot
+         for the display HAL (ro.surface_flinger.udfps_qti_layer_types), which raises the panel
+         HBM in the same frame the dim layer appears, so only the dot stands out.
+         Brightness-to-alpha table from the stock UI. -->
     <bool name="config_udfpsFrameworkDimming">true</bool>
-    <bool name="config_udfpsDimOnlyWhileIlluminated">true</bool>
     <string-array name="config_udfpsDimmingBrightnessAlphaArray" translatable="false">
         <item>0,238</item>
         <item>1,231</item>

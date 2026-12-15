@@ -16,14 +16,15 @@
 #define LOG_TAG "android.hardware.biometrics.fingerprint@2.3-service.AI2201"
 #define LOG_VERBOSE "android.hardware.biometrics.fingerprint@2.3-service.AI2201"
 
-#include <android-base/file.h>
 #include <android-base/logging.h>
+#include <android-base/unique_fd.h>
 #include <hardware/hw_auth_token.h>
 
 #include <hardware/hardware.h>
 #include <hardware/fingerprint.h>
 #include "BiometricsFingerprint.h"
 
+#include <fcntl.h>
 #include <inttypes.h>
 #include <poll.h>
 #include <chrono>
@@ -36,13 +37,10 @@
 #define CMD_LIGHT_AREA_STABLE 200002
 #define CMD_PARTIAL_FINGER_DETECTED 200004
 
-// Panel "fingerprint HBM": maximum brightness for the illuminated area over the sensor.
-#define GLOBAL_HBM_PATH "/proc/globalHbm"
-
-// The stock composer only raises the panel HBM for a spot layer reported by the stock
-// SurfaceFlinger, so HBM is driven directly; give the panel a couple of frames to reach full
-// brightness before telling the sensor that the light area is ready.
-#define LIGHT_AREA_SETTLE_MS 40
+// The display driver raises this node once the illumination dot has been on the panel for a
+// couple of frames; the sensor must not capture before that.
+#define SPOT_READY_PATH "/sys/class/asus_fod/spot_on_achieved"
+#define SPOT_READY_TIMEOUT_MS 500
 
 namespace android {
 namespace hardware {
@@ -58,12 +56,6 @@ using RequestStatus =
         android::hardware::biometrics::fingerprint::V2_1::RequestStatus;
 
 BiometricsFingerprint *BiometricsFingerprint::sInstance = nullptr;
-
-static void setGlobalHbm(bool enable) {
-    if (!android::base::WriteStringToFile(enable ? "1" : "0", GLOBAL_HBM_PATH)) {
-        PLOG(ERROR) << "Failed to write " << GLOBAL_HBM_PATH;
-    }
-}
 
 BiometricsFingerprint::BiometricsFingerprint() : mClientCallback(nullptr), mDevice(nullptr) {
     sInstance = this; // keep track of the most recent instance
@@ -103,21 +95,57 @@ Return<bool> BiometricsFingerprint::isUdfps(uint32_t) {
     return true;
 }
 
+static bool readSpotReady(int fd) {
+    char value = '0';
+    if (lseek(fd, 0, SEEK_SET) < 0 || read(fd, &value, 1) != 1) {
+        return false;
+    }
+    return value == '1';
+}
+
+// Blocks until the illumination dot is lit, or the timeout expires.
+static void waitForSpotReady() {
+    android::base::unique_fd fd(open(SPOT_READY_PATH, O_RDONLY | O_CLOEXEC));
+    if (fd < 0) {
+        PLOG(ERROR) << "Failed to open " << SPOT_READY_PATH;
+        std::this_thread::sleep_for(std::chrono::milliseconds(SPOT_READY_TIMEOUT_MS / 10));
+        return;
+    }
+
+    auto deadline = std::chrono::steady_clock::now() +
+                    std::chrono::milliseconds(SPOT_READY_TIMEOUT_MS);
+    while (!readSpotReady(fd.get())) {
+        auto remaining = std::chrono::duration_cast<std::chrono::milliseconds>(
+                deadline - std::chrono::steady_clock::now());
+        if (remaining.count() <= 0) {
+            LOG(WARNING) << "Timed out waiting for the illumination dot";
+            return;
+        }
+        // sysfs_notify() wakes pollers with POLLPRI | POLLERR.
+        struct pollfd pfd = {.fd = fd.get(), .events = POLLPRI | POLLERR};
+        poll(&pfd, 1, remaining.count());
+    }
+}
+
 Return<void> BiometricsFingerprint::onFingerDown(uint32_t, uint32_t, float, float) {
-    setGlobalHbm(true);
+    uint32_t touch = ++mTouchId;
+    mFingerDown = true;
     mCmdQueue.push(CMD_FINGER_DOWN);
-    std::thread([this]() {
-        std::this_thread::sleep_for(std::chrono::milliseconds(LIGHT_AREA_SETTLE_MS));
-        mCmdQueue.push(CMD_LIGHT_AREA_STABLE);
+    std::thread([this, touch]() {
+        waitForSpotReady();
+        // Skip it if the finger was lifted meanwhile.
+        if (mTouchId == touch && mFingerDown) {
+            mCmdQueue.push(CMD_LIGHT_AREA_STABLE);
+        }
     }).detach();
 
     return Void();
 }
 
 Return<void> BiometricsFingerprint::onFingerUp() {
+    mFingerDown = false;
     mCmdQueue.push(CMD_FINGER_UP);
     mCmdQueue.push(CMD_LIGHT_AREA_CLOSE);
-    setGlobalHbm(false);
 
     return Void();
 }
@@ -327,7 +355,6 @@ void BiometricsFingerprint::notify(const fingerprint_msg_t *msg) {
     const uint64_t devId = reinterpret_cast<uint64_t>(thisPtr->mDevice);
     switch (msg->type) {
         case FINGERPRINT_ERROR: {
-                setGlobalHbm(false);
                 int32_t vendorCode = 0;
                 FingerprintError result = VendorErrorFilter(msg->data.error, &vendorCode);
                 ALOGD("onError(%d)", result);
@@ -380,10 +407,6 @@ void BiometricsFingerprint::notify(const fingerprint_msg_t *msg) {
             break;
         case FINGERPRINT_AUTHENTICATED:
             if (msg->data.authenticated.finger.fid != 0) {
-                // SystemUI hides the UDFPS overlay after a successful match without reporting
-                // the finger up, so don't leave the HBM on. A rejected attempt keeps it on for
-                // the next capture while the finger is still on the sensor.
-                setGlobalHbm(false);
                 ALOGD("onAuthenticated(fid=%d, gid=%d)",
                     msg->data.authenticated.finger.fid,
                     msg->data.authenticated.finger.gid);

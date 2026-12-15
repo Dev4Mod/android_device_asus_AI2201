@@ -282,3 +282,6 @@ vendor.usb.product_string=ROG Phone 6
 persist.dbg.volte_avail_ovr=1
 persist.dbg.vt_avail_ovr=1
 persist.dbg.wfc_avail_ovr=1
+
+# Tag the UDFPS dim layer and illumination dot for the display HAL
+ro.surface_flinger.udfps_qti_layer_types=true

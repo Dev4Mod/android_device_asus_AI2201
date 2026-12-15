@@ -14,9 +14,10 @@ allow hal_fingerprint_default self:netlink_socket create_socket_perms_no_ioctl;
 allow hal_fingerprint_default vendor_dmabuf_qseecom_heap_device:chr_file rw_file_perms;
 set_prop(hal_fingerprint_default, vendor_gx_fpd_prop)
 
-# Raise the panel HBM while a finger is on the under-display sensor
-allow hal_fingerprint_default asus_display_proc_exec:file w_file_perms;
-
 # The Goodix module looks up the QTI perf HAL for boosts while matching
 allow hal_fingerprint_default vendor_hal_perf_hwservice:hwservice_manager find;
 set_prop(hal_fingerprint_default, vendor_asus_prop)
+
+# Wait for the display driver to report the illumination dot as lit
+allow hal_fingerprint_default vendor_sysfs_graphics:dir search;
+allow hal_fingerprint_default vendor_sysfs_graphics:file r_file_perms;

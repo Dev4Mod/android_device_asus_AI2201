@@ -117,3 +117,4 @@ genfscon sysfs /devices/platform/soc/soc:goodix_fp/wakeup                       
 genfscon sysfs /devices/platform/soc/988000.i2c/i2c-9/9-0030/wakeup                          u:object_r:sysfs_wakeup:s0
 genfscon sysfs /devices/platform/soc/a84000.i2c/i2c-4/4-0029/wakeup                          u:object_r:sysfs_wakeup:s0
 genfscon sysfs /devices/platform/soc/984000.i2c/i2c-0/0-004e/wakeup                          u:object_r:sysfs_wakeup:s0
+genfscon sysfs /class/asus_fod/spot_on_achieved                                                 u:object_r:vendor_sysfs_graphics:s0
