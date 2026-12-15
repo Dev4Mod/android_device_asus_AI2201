@@ -612,6 +612,10 @@
         <item>110</item>
     </integer-array>
 
+    <!-- Don't switch to the highest refresh rate while the fingerprint sensor is illuminated: the
+         panel brightness changes with the refresh rate and the sensor rejects the capture -->
+    <bool name="config_udfpsKeepRefreshRate">true</bool>
+
     <!-- Allow fingerprint unlock with the screen off on UDFPS devices -->
     <bool name="config_screen_off_udfps_enabled">true</bool>
 
