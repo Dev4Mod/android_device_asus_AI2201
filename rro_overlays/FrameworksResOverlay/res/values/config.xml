@@ -578,6 +578,9 @@
     <integer name="config_defaultRefreshRate">90</integer>
     <integer name="config_defaultPeakRefreshRate">90</integer>
 
+    <!-- The ASUS gallery manages photos and videos taken with the ASUS camera -->
+    <string name="config_systemGallery" translatable="false">com.asus.gallery</string>
+
     <!-- The list of packages to automatically opt out of refresh rates higher than 60hz because
          of known compatibility issues. -->
     <string-array name="config_highRefreshRateBlacklist">
